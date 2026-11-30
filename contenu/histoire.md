@@ -27,7 +27,7 @@ Le toh, ou motmot à sourcils bleus, est l'oiseau emblématique de la péninsule
 
 Nous lui avons emprunté son nom parce qu'il nous ressemble : attaché à son territoire, toujours près de l'eau et de la forêt. La nature du Yucatán est au cœur de chaque voyage que nous organisons, et nous tenons à la faire découvrir avec respect.
 
-Photo : toh photographié à Mérida (Pexels, à fournir par Coline).
+Photo : toh_oiseau_01 (Pexels, licence gratuite, fournie par Coline).
 
 ## Nos valeurs
 - La confiance : des liens tissés avec les familles de Yalcobá, au fil d'une collaboration dans la durée.

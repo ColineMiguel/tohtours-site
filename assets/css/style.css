@@ -779,3 +779,4 @@ p { margin: 0 0 1em; max-width: 68ch; }
 .recit__texte p:not(.surtitre):not(.histoire__signature) { font-size: 1.08rem; }
 .recit .histoire__signature { font-size: 2.2rem; line-height: 1; color: var(--mot-script); margin-top: 0.3em; }
 @media (max-width: 860px) { .recit { grid-template-columns: 1fr; } .recit--inverse .recit__photo { order: 0; } .recit__photo img, .recit__photo--symbole { aspect-ratio: 4 / 3; } }
+.recit__photo--toh img { object-position: 30% 40%; }
