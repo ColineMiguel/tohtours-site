@@ -799,3 +799,24 @@ p { margin: 0 0 1em; max-width: 68ch; }
 .interlocutrice strong { color: var(--sur-forte); }
 @media (max-width: 900px) { .presentation { grid-template-columns: 1fr; } }
 @media (max-width: 560px) { .engagements { grid-template-columns: 1fr; } .engagements > div, .engagements > div + div { padding: 14px 0; border-left: 0; border-bottom: 1px solid rgb(var(--ligne) / 0.2); } }
+
+/* ---------- Sélecteur de langue FR / EN / ES ---------- */
+@media (min-width: 901px) { .nav { display: flex; align-items: center; gap: clamp(14px, 2vw, 30px); } }
+.langues { display: flex; align-items: center; gap: 2px; padding-left: clamp(10px, 1.4vw, 20px); border-left: 1px solid rgb(var(--ligne) / 0.2); }
+.nav .langues a {
+  justify-content: center; min-width: 32px; min-height: 32px; padding: 0 4px;
+  font-size: 0.78rem; letter-spacing: 0.06em; font-weight: 600;
+  color: var(--encre-douce); border-radius: var(--rayon-mini);
+}
+.nav .langues a::after { display: none; }
+.nav .langues a:hover { color: var(--marque); background: rgb(var(--ligne) / 0.07); }
+.nav .langues a[aria-current="true"] { color: var(--sur-forte); background: var(--marque); }
+@media (max-width: 900px) {
+  .langues { gap: 8px; padding: 4px var(--gouttiere) 20px; border-left: 0; }
+  .nav .langues a { width: auto; min-width: 48px; min-height: 44px; padding: 0 12px; font-size: 0.9rem; border: 1px solid rgb(var(--ligne) / 0.2); }
+  .nav .langues a[aria-current="true"] { border-color: var(--marque); }
+}
+.nav a { white-space: nowrap; }
+@media (min-width: 901px) and (max-width: 1080px) {
+  .entete .bouton--whatsapp { display: none; }
+}
