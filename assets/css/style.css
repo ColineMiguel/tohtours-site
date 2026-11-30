@@ -827,3 +827,6 @@ p { margin: 0 0 1em; max-width: 68ch; }
 @media (min-width: 901px) and (max-width: 1080px) {
   .entete .bouton--whatsapp { display: none; }
 }
+
+/* Mentions discrètes (option végétarienne) */
+.programme em, .carte__detail em { color: var(--encre-douce); }
