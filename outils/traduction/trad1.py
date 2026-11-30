@@ -12,7 +12,7 @@ T = {
 "Excursions": ("Day tours", "Excursiones"),
 "Deux circuits et des activités à la carte, privés, à partir de 2 personnes.": ("Two tours and à la carte activities, all private, from 2 people.", "Dos recorridos y actividades a la carta, privados, desde 2 personas."),
 "Organisation de voyage": ("Tailor-made trips", "Viaje personalizado"),
-"Votre voyage au Yucatán, conçu sur mesure et accompagné de A à Z.": ("Your trip to the Yucatán, tailor-made and supported from start to finish.", "Tu viaje al Yucatán, diseñado contigo y acompañado de principio a fin."),
+"Votre voyage au Yucatán, conçu sur mesure et accompagné de A à Z.": ("Your trip to the Yucatán, tailor-made and supported from start to finish.", "Tu viaje a Yucatán, diseñado contigo y acompañado de principio a fin."),
 "Réceptif": ("For travel agencies", "Receptivo"),
 "Votre partenaire local au Yucatán pour agences de voyage et travel planners.": ("Your local partner in the Yucatán for travel agencies and travel planners.", "Tu socio local en Yucatán para agencias de viajes y travel planners."),
 "Notre histoire": ("Our story", "Nuestra historia"),

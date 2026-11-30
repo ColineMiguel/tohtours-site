@@ -1,7 +1,7 @@
 T = {
 "Organisation de voyage : Toh Tours Yucatán": ("Tailor-made trips: Toh Tours Yucatán", "Viaje personalizado: Toh Tours Yucatán"),
 "Organisation de <span class=\"accent\">voyage</span>": ("Tailor-made <span class=\"accent\">trips</span>", "Viaje <span class=\"accent\">personalizado</span>"),
-"Votre voyage au Yucatán, <strong>conçu sur mesure</strong> et accompagné de A à Z.": ("Your trip to the Yucatán, <strong>tailor-made</strong> and supported from start to finish.", "Tu viaje al Yucatán, <strong>diseñado contigo</strong> y acompañado de principio a fin."),
+"Votre voyage au Yucatán, <strong>conçu sur mesure</strong> et accompagné de A à Z.": ("Your trip to the Yucatán, <strong>tailor-made</strong> and supported from start to finish.", "Tu viaje a Yucatán, <strong>diseñado contigo</strong> y acompañado de principio a fin."),
 "[[1]][[0]] Écrire sur WhatsApp[[2]] [[3]]Vos envies[[4]]": ("[[1]][[0]] Message us on WhatsApp[[2]] [[3]]Your interests[[4]]", "[[1]][[0]] Escríbenos por WhatsApp[[2]] [[3]]Lo que te gusta[[4]]"),
 "Carte du Mexique : la péninsule du Yucatán, à l'est, est mise en évidence": ("Map of Mexico with the Yucatán Peninsula, in the east, highlighted", "Mapa de México con la península de Yucatán, al este, resaltada"),
 "Mexique": ("Mexico", "México"),
