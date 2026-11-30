@@ -760,3 +760,10 @@ p { margin: 0 0 1em; max-width: 68ch; }
 .section--forte .heros__actions { margin-top: 24px; }
 @media (max-width: 900px) { .services { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 560px) { .services { grid-template-columns: 1fr; } }
+.services--deux { grid-template-columns: repeat(2, 1fr); max-width: 980px; }
+@media (max-width: 560px) { .services--deux { grid-template-columns: 1fr; } }
+.etapes--quatre { grid-template-columns: repeat(4, 1fr); }
+.etapes--quatre::before { right: calc(25% - var(--pastille) / 2); }
+.js .etapes--quatre[data-apparition].est-visible li:nth-child(4) { transition-delay: 1.3s; }
+@media (max-width: 1000px) and (min-width: 761px) { .etapes--quatre { grid-template-columns: repeat(2, 1fr); row-gap: 48px; } .etapes--quatre::before { display: none; } }
+@media (max-width: 760px) { .etapes--quatre { grid-template-columns: 1fr; } .etapes--quatre::before { display: none; } }
