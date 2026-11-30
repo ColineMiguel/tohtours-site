@@ -307,13 +307,21 @@ p { margin: 0 0 1em; max-width: 68ch; }
 /* ---------- Avis : défilement de droite à gauche ---------- */
 .avis { overflow: hidden; padding-block: 8px 24px; }
 .avis__piste { display: flex; gap: 24px; width: max-content; padding-inline: var(--gouttiere); }
-.avis.est-anime .avis__piste { padding-inline: 0; animation: defilement var(--duree, 60s) linear infinite; }
-.avis.est-anime:hover .avis__piste,
-.avis.est-anime:focus-within .avis__piste { animation-play-state: paused; }
-@keyframes defilement { to { transform: translateX(var(--decalage, -50%)); } }
+.avis.est-anime { overflow-x: auto; scrollbar-width: none; overscroll-behavior-x: contain; cursor: grab; }
+.avis.est-anime::-webkit-scrollbar { display: none; }
+.avis.est-anime .avis__piste { padding-inline: 0; }
+.avis.est-saisi { cursor: grabbing; user-select: none; }
+.avis__commandes { display: flex; justify-content: center; gap: 12px; }
+.avis__fleche {
+  display: grid; place-items: center; width: 48px; height: 48px; padding: 0; border-radius: 50%;
+  border: 1px solid rgb(var(--ligne) / 0.3); background: var(--carte); color: var(--marque); cursor: pointer;
+  transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+}
+.avis__fleche svg { width: 20px; height: 20px; }
+.avis__fleche--precedent svg { transform: scaleX(-1); }
+.avis__fleche:hover { background: var(--marque); border-color: var(--marque); color: var(--fond); }
 @media (prefers-reduced-motion: reduce) {
-  .avis { overflow-x: auto; scroll-snap-type: x mandatory; }
-  .avis__carte { scroll-snap-align: start; }
+  .avis { overflow-x: auto; }
 }
 .avis__carte {
   margin: 0; width: min(84vw, 470px); flex: none;
@@ -676,7 +684,6 @@ p { margin: 0 0 1em; max-width: 68ch; }
   .js .itin[data-apparition] .itin__pin circle { r: 17px; transition: none; }
   .itin__etape { transition: none; }
 }
-.avis.est-en-pause .avis__piste { animation-play-state: paused; }
 
 /* Photos ajoutées le 12/11 */
 .histoire__photo--portrait img { object-position: 50% 25%; }

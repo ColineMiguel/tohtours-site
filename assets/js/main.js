@@ -6,10 +6,11 @@
   // Textes affichés par le script, selon la langue de la page (fr, en, es)
   var LANGUE = (document.documentElement.lang || "fr").slice(0, 2);
   var TEXTES = {
-    fr: { voir: "Voir les détails", masquer: "Masquer les détails" },
-    en: { voir: "See the details", masquer: "Hide the details" },
-    es: { voir: "Ver los detalles", masquer: "Ocultar los detalles" }
-  }[LANGUE] || { voir: "Voir les détails", masquer: "Masquer les détails" };
+    fr: { voir: "Voir les détails", masquer: "Masquer les détails", precedent: "Avis précédent", suivant: "Avis suivant" },
+    en: { voir: "See the details", masquer: "Hide the details", precedent: "Previous review", suivant: "Next review" },
+    es: { voir: "Ver los detalles", masquer: "Ocultar los detalles", precedent: "Opinión anterior", suivant: "Opinión siguiente" }
+  };
+  TEXTES = TEXTES[LANGUE] || TEXTES.fr;
 
   // Menu mobile
   var bouton = document.querySelector(".entete__menu");
@@ -70,15 +71,18 @@
     if (ordinateur.matches) montrer(0);
   }
 
-  // Avis : les cartes arrivent par la droite et défilent vers la gauche, en boucle
+  // Avis : les cartes défilent seules vers la gauche, en boucle.
+  // On peut aussi les faire glisser (souris, doigt, pavé tactile) ou utiliser les flèches.
   document.querySelectorAll("[data-defilement]").forEach(function (bande) {
-    if (reduit.matches) return;
     var piste = bande.querySelector(".avis__piste");
     var originales = Array.prototype.slice.call(piste.children);
+    var ecart = parseFloat(getComputedStyle(piste).columnGap) || 0;
+    var pas = originales[0].getBoundingClientRect().width + ecart;
+    var serie = 0;
+    originales.forEach(function (c) { serie += c.getBoundingClientRect().width + ecart; });
+    // Copies des avis : assez pour pouvoir glisser d'une série dans les deux sens sans voir de bord
     var copies = 0;
-    // Dupliquer les avis jusqu'à couvrir deux fois la largeur de l'écran
-    // (au moins une copie, pour que la boucle reprenne sans trou)
-    while ((copies === 0 || piste.scrollWidth < window.innerWidth * 2 + 1000) && copies < 6) {
+    while ((copies < 2 || piste.scrollWidth < serie * 2 + window.innerWidth + 200) && copies < 8) {
       originales.forEach(function (carteAvis) {
         var copie = carteAvis.cloneNode(true);
         copie.setAttribute("aria-hidden", "true");
@@ -86,13 +90,102 @@
       });
       copies++;
     }
-    // Le décalage correspond exactement à une série d'avis, pour une boucle sans saut
-    var ecart = parseFloat(getComputedStyle(piste).columnGap) || 0;
-    var serie = 0;
-    originales.forEach(function (c) { serie += c.getBoundingClientRect().width + ecart; });
-    piste.style.setProperty("--decalage", "-" + serie + "px");
-    piste.style.setProperty("--duree", Math.round(serie / 30) + "s");
     bande.classList.add("est-anime");
+
+    // Flèches précédent / suivant
+    var icones = document.querySelector('use[href*="icones.svg"]');
+    var sprite = icones ? icones.getAttribute("href").split("#")[0] : "assets/img/icones.svg";
+    var commandes = document.createElement("div");
+    commandes.className = "conteneur avis__commandes";
+    commandes.innerHTML =
+      '<button type="button" class="avis__fleche avis__fleche--precedent" aria-label="' + TEXTES.precedent + '"><svg aria-hidden="true"><use href="' + sprite + '#fleche"/></svg></button>' +
+      '<button type="button" class="avis__fleche" aria-label="' + TEXTES.suivant + '"><svg aria-hidden="true"><use href="' + sprite + '#fleche"/></svg></button>';
+    bande.parentNode.insertBefore(commandes, bande.nextSibling);
+
+    var pos = serie;          // position voulue (en pixels, avec décimales)
+    var cible = null;         // destination d'un clic sur une flèche
+    var survol = false, saisi = false, attente = 0;
+    bande.scrollLeft = pos;
+
+    // Garde la position dans la série du milieu : la boucle ne se voit pas
+    var boucler = function () {
+      var decalage = 0;
+      if (pos < serie * 0.5) decalage = serie;
+      else if (pos > serie * 1.5) decalage = -serie;
+      if (decalage) { pos += decalage; if (cible !== null) cible += decalage; }
+      return decalage;
+    };
+    var placer = function () { bande.scrollLeft = pos; };
+    var patienter = function (ms) { attente = performance.now() + ms; };
+
+    commandes.querySelectorAll(".avis__fleche").forEach(function (f, i) {
+      f.addEventListener("click", function () {
+        var depart = cible !== null ? cible : pos;
+        cible = depart + (i === 0 ? -pas : pas);
+        if (reduit.matches) { pos = cible; cible = null; boucler(); placer(); }
+        patienter(5000);
+      });
+    });
+
+    bande.addEventListener("mouseenter", function () { survol = true; });
+    bande.addEventListener("mouseleave", function () { survol = false; });
+
+    // Défilement par l'utilisateur (doigt, pavé tactile, molette horizontale)
+    bande.addEventListener("scroll", function () {
+      if (Math.abs(bande.scrollLeft - pos) > 2) {
+        pos = bande.scrollLeft; cible = null;
+        if (boucler()) placer();
+        patienter(3000);
+      }
+    }, { passive: true });
+
+    // Glisser à la souris
+    var departX = 0, departPos = 0, glisse = false;
+    bande.addEventListener("pointerdown", function (e) {
+      if (e.pointerType !== "mouse" || e.button !== 0) return;
+      saisi = true; glisse = false; cible = null;
+      departX = e.clientX; departPos = pos;
+      bande.classList.add("est-saisi");
+    });
+    window.addEventListener("pointermove", function (e) {
+      if (!saisi) return;
+      var dx = e.clientX - departX;
+      if (Math.abs(dx) > 4) glisse = true;
+      if (!glisse) return;
+      e.preventDefault();
+      pos = departPos - dx;
+      departPos += boucler();
+      placer();
+    });
+    window.addEventListener("pointerup", function () {
+      if (!saisi) return;
+      saisi = false;
+      bande.classList.remove("est-saisi");
+      patienter(3000);
+    });
+    // Après un glissement, le relâchement ne doit pas compter comme un clic
+    bande.addEventListener("click", function (e) {
+      if (glisse) { e.preventDefault(); e.stopPropagation(); glisse = false; }
+    }, true);
+    bande.addEventListener("dragstart", function (e) { e.preventDefault(); });
+
+    var avant = performance.now();
+    var tic = function (t) {
+      var dt = Math.min(t - avant, 100);
+      avant = t;
+      if (!saisi) {
+        if (cible !== null) {
+          pos += (cible - pos) * Math.min(1, dt / 90);
+          if (Math.abs(cible - pos) < 0.5) { pos = cible; cible = null; }
+          boucler(); placer();
+        } else if (!reduit.matches && !survol && t > attente && !bande.classList.contains("est-en-pause") && !bande.contains(document.activeElement)) {
+          pos += dt * 0.03;   // 30 pixels par seconde
+          boucler(); placer();
+        }
+      }
+      requestAnimationFrame(tic);
+    };
+    requestAnimationFrame(tic);
   });
 
   // Apparition progressive des sections et des cartes au défilement
