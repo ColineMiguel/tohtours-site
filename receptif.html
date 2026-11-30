@@ -14,7 +14,7 @@
   <link rel="preload" href="assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/fraunces-italic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/style.css?v=2">
+  <link rel="stylesheet" href="assets/css/style.css?v=10">
   <script>document.documentElement.classList.add("js")</script>
   <meta property="og:title" content="Toh Tours Yucatán">
   <meta property="og:description" content="Le Yucatán maya, vécu de l'intérieur. Excursions, voyages sur mesure, réceptif.">
@@ -37,8 +37,8 @@
       <nav class="nav" id="nav" aria-label="Menu principal">
         <ul>
           <li><a href="excursions.html">Excursions</a></li>
-          <li><a href="organisation.html">Organisation de voyage <span class="badge-bientot">Bientôt</span></a></li>
-          <li><a href="receptif.html" aria-current="page">Réceptif <span class="badge-bientot">Bientôt</span></a></li>
+          <li><a href="organisation.html">Organisation de voyage</a></li>
+          <li><a href="receptif.html" aria-current="page">Réceptif</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
@@ -49,17 +49,117 @@
   </header>
 
   <main id="contenu">
-    <section class="conteneur bientot bientot--photo" aria-labelledby="titre-page">
-      <div>
-      <span class="accent">Bientôt</span>
-      <h1 id="titre-page">Réceptif</h1>
-      <p>Votre partenaire local au Yucatán pour agences de voyage et travel planners.</p>
-      <div class="heros__actions">
-        <a class="bouton bouton--terre" href="https://wa.me/529851060333"><svg aria-hidden="true"><use href="assets/img/icones.svg#whatsapp"/></svg> Écrire sur WhatsApp</a>
-        <a class="bouton bouton--contour-fonce" href="excursions.html">Voir les excursions</a>
+    <section class="heros" aria-labelledby="titre-page">
+      <div class="conteneur">
+        <div class="heros__cadre">
+          <img src="assets/img/bureau_01-800.webp" srcset="assets/img/bureau_01-800.webp 800w, assets/img/bureau_01-1600.webp 1600w" sizes="(max-width: 1240px) 100vw, 1240px" fetchpriority="high" alt="Un bureau de travail avec ordinateurs, devant une fenêtre" width="800" height="1067">
+          <div class="heros__texte">
+            <h1 id="titre-page"><span class="accent">Réceptif</span></h1>
+            <p class="heros__sous-titre">Votre <strong>partenaire local au Yucatán</strong> pour agences de voyage et travel planners.</p>
+            <div class="heros__actions">
+              <a class="bouton bouton--terre" href="mailto:contact@tohtours.com?subject=Demande%20r%C3%A9ceptif"><svg aria-hidden="true"><use href="assets/img/icones.svg#mail"/></svg> Demander le catalogue</a>
+              <a class="bouton bouton--contour" href="#services">Nos services</a>
+            </div>
+          </div>
+        </div>
       </div>
+    </section>
+
+    <section class="section" aria-labelledby="titre-partenaire">
+      <div class="conteneur presentation">
+        <div class="presentation__texte" data-apparition>
+          <p class="surtitre">Agences de voyage et travel planners</p>
+          <h2 id="titre-partenaire">Votre réceptif francophone au <span class="accent">Mexique</span></h2>
+          <p>Toh Tours Yucatán assure la <strong>prise en charge locale de vos voyageurs</strong> dans la péninsule du Yucatán. Depuis Valladolid, nous gérons les réservations, les paiements aux prestataires et le suivi sur place, de l'arrivée au départ de vos clients.</p>
+          <p><strong>Vous gardez la relation commerciale</strong> avec vos clients&nbsp;; nous assurons l'opérationnel sur le terrain.</p>
+          <dl class="engagements">
+            <div><dt>Devis</dt><dd>sous 48&nbsp;h</dd></div>
+            <div><dt>Assistance</dt><dd>WhatsApp 7&nbsp;j/7</dd></div>
+            <div><dt>Langues</dt><dd>français, anglais, espagnol</dd></div>
+          </dl>
+        </div>
+        <aside class="interlocutrice" aria-labelledby="titre-coline" data-apparition>
+          <img src="assets/img/coline_01-800.webp" alt="Coline, fondatrice de Toh Tours Yucatán" width="800" height="1195" loading="lazy">
+          <div>
+            <p class="surtitre">Votre interlocutrice</p>
+            <h3 id="titre-coline">Coline</h3>
+            <p class="interlocutrice__role">Fondatrice, basée à Valladolid</p>
+            <p>Installée au Yucatán depuis 2022, Coline a d'abord travaillé avec une ONG auprès des communautés mayas de la péninsule, sur des projets de développement local et de tourisme rural. Elle organise aujourd'hui des séjours pour des voyageurs francophones dans toute la région.</p>
+            <p>Avec Miguel, son compagnon mexicain, elle connaît le Yucatán de l'intérieur et fait le lien entre <strong>les attentes de vos clients et la réalité du terrain</strong>.</p>
+          </div>
+        </aside>
       </div>
-      <figure class="bientot__photo"><img src="assets/img/bureau_01-800.webp" srcset="assets/img/bureau_01-800.webp 800w, assets/img/bureau_01-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 45vw" alt="Un bureau de travail avec ordinateurs, devant une fenêtre" width="800" height="1067" fetchpriority="high"></figure>
+    </section>
+
+    <section class="section section--cenote" id="services" aria-labelledby="titre-services">
+      <div class="conteneur">
+        <div class="section__entete" data-apparition>
+          <h2 id="titre-services">Nos <span class="accent">services</span></h2>
+        </div>
+        <ul class="services services--deux">
+          <li data-apparition><h3>Réservations</h3><p>Hébergements, activités et excursions, auprès de <strong>prestataires locaux de confiance</strong>.</p></li>
+          <li data-apparition><h3>Paiements sur place</h3><p>Nous <strong>réglons les prestataires locaux</strong> pour vous, sans démarches de votre côté.</p></li>
+          <li data-apparition><h3>Logistique</h3><p>Transferts ou location de voiture, horaires et <strong>coordination entre les étapes</strong>.</p></li>
+          <li data-apparition><h3>Conciergerie</h3><p>Un contact joignable pendant tout le séjour pour répondre à vos voyageurs, ajuster le programme et être <strong>présent en cas d'imprévu</strong>.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--creme" aria-labelledby="titre-pourquoi">
+      <div class="conteneur">
+        <div class="section__entete" data-apparition>
+          <h2 id="titre-pourquoi">Pourquoi nous <span class="accent">choisir</span></h2>
+        </div>
+        <ul class="valeurs">
+          <li data-apparition><h3>Sur le terrain</h3><p>Nous vivons à Valladolid, à mi-chemin entre Cancún et Mérida.</p></li>
+          <li data-apparition><h3>Francophones</h3><p>Une fondatrice française installée au Yucatán&nbsp;: vos clients sont accompagnés <strong>dans leur langue</strong>.</p></li>
+          <li data-apparition><h3>À taille humaine</h3><p>Des petits groupes privés, et <strong>un seul interlocuteur</strong> pour vous comme pour vos voyageurs.</p></li>
+          <li data-apparition><h3>Authentique</h3><p>Un lien direct avec les familles de Yalcobá et des partenaires locaux choisis un par un.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="titre-etapes">
+      <div class="conteneur">
+        <div class="section__entete" data-apparition>
+          <h2 id="titre-etapes">Comment nous <span class="accent">travaillons</span></h2>
+        </div>
+        <ol class="etapes etapes--quatre" data-apparition>
+          <li>
+            <span class="etapes__pastille" aria-hidden="true"><svg><use href="assets/img/icones.svg#message"/></svg></span>
+            <h3>Votre demande</h3>
+            <p>Vous nous envoyez <strong>le programme ou la demande</strong> de vos clients&nbsp;: dates, nombre de voyageurs, envies. <strong>Devis sous 48&nbsp;h.</strong></p>
+          </li>
+          <li>
+            <span class="etapes__pastille" aria-hidden="true"><svg><use href="assets/img/icones.svg#boussole"/></svg></span>
+            <h3>Nous construisons le circuit</h3>
+            <p>Pas encore de programme&nbsp;? Nous vous <strong>recommandons des prestataires de confiance</strong> et vous accompagnons pour créer le circuit qui correspond à vos clients.</p>
+          </li>
+          <li>
+            <span class="etapes__pastille" aria-hidden="true"><svg><use href="assets/img/icones.svg#carte"/></svg></span>
+            <h3>Nous organisons</h3>
+            <p>Nous <strong>réservons et coordonnons</strong> les prestations sur place. Vos voyageurs reçoivent leur <strong>feuille de route</strong> et un document de préparatifs.</p>
+          </li>
+          <li>
+            <span class="etapes__pastille" aria-hidden="true"><svg><use href="assets/img/icones.svg#whatsapp"/></svg></span>
+            <h3>Nous suivons vos voyageurs</h3>
+            <p>Pendant le séjour, nous restons <strong>joignables 7&nbsp;j/7 sur WhatsApp</strong>, pour eux comme pour vous.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--forte" aria-labelledby="titre-catalogue">
+      <div class="conteneur salsa" data-apparition>
+        <h2 id="titre-catalogue">Parlons de vos <span class="accent">projets</span></h2>
+        <div>
+          <p><strong>Catalogue, exemples de circuits et conditions professionnelles sur demande.</strong> Écrivez-nous en présentant votre agence, nous vous répondons rapidement.</p>
+          <div class="heros__actions">
+            <a class="bouton bouton--terre" href="mailto:contact@tohtours.com?subject=Demande%20r%C3%A9ceptif"><svg aria-hidden="true"><use href="assets/img/icones.svg#mail"/></svg> contact@tohtours.com</a>
+            <a class="bouton bouton--contour" href="https://wa.me/529851060333"><svg aria-hidden="true"><use href="assets/img/icones.svg#whatsapp"/></svg> WhatsApp</a>
+          </div>
+        </div>
+      </div>
     </section>
   </main>
 
@@ -89,6 +189,6 @@
   <a class="whatsapp-flottant" href="https://wa.me/529851060333" aria-label="Écrire sur WhatsApp">
     <svg aria-hidden="true"><use href="assets/img/icones.svg#whatsapp"/></svg>
   </a>
-  <script src="assets/js/main.js?v=2" defer></script>
+  <script src="assets/js/main.js?v=3" defer></script>
 </body>
 </html>

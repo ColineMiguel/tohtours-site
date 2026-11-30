@@ -697,3 +697,105 @@ p { margin: 0 0 1em; max-width: 68ch; }
   .carte__detail .vignette { clip-path: inset(0 0 100% 0 round var(--rayon-mini)); }
   .carte__item.est-active .vignette { clip-path: inset(0 0 0 0 round var(--rayon-mini)); }
 }
+
+/* ---------- Organisation : zone (carte du Mexique), repères, ce que nous organisons ---------- */
+.visuellement-cache { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.zone { display: grid; grid-template-columns: 1.25fr 1fr; gap: clamp(28px, 5vw, 80px); align-items: center; }
+.zone__carte { position: relative; margin: 0; padding: clamp(8px, 2vw, 20px); border-radius: var(--rayon); background: #cfe7e2; box-shadow: var(--ombre); }
+.zone__carte svg { display: block; width: 100%; height: auto; }
+.zone__voisins { fill: #e8efe9; stroke: #b8cfc9; stroke-width: 1; }
+.zone__mexique { fill: var(--fond); stroke: rgb(var(--ligne) / 0.45); stroke-width: 1.2; stroke-linejoin: round; }
+.zone__peninsule { fill: var(--accent); stroke: var(--marque); stroke-width: 1.4; stroke-linejoin: round; }
+.zone__pays { font-family: var(--titre); font-weight: 700; font-size: 34px; fill: var(--marque); opacity: 0.35; letter-spacing: 0.04em; }
+.zone__etiquette { font-family: var(--titre); font-style: italic; font-weight: 600; font-size: 22px; fill: var(--mot-script); text-anchor: middle; }
+.zone__ville-point { fill: var(--terre); stroke: var(--fond); stroke-width: 3; }
+.zone__ville { font-family: var(--texte); font-weight: 700; font-size: 17px; fill: var(--profonde); text-anchor: middle; paint-order: stroke; stroke: var(--fond); stroke-width: 4px; stroke-linejoin: round; }
+.zone__carte .itin__source { left: 18px; bottom: 10px; }
+.zone__texte h2 { margin-bottom: 0.5em; }
+.zone__texte p:not(.surtitre) { font-size: 1.08rem; }
+.reperes { display: grid; grid-template-columns: repeat(3, 1fr); margin: clamp(48px, 7vw, 96px) 0 0; border-top: 1px solid rgb(var(--ligne) / 0.2); }
+.reperes > div { padding: clamp(22px, 3vw, 36px) clamp(16px, 3vw, 40px) 0 0; }
+.reperes > div + div { padding-left: clamp(16px, 3vw, 40px); border-left: 1px solid rgb(var(--ligne) / 0.2); }
+.reperes dt { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent-texte); margin-bottom: 10px; }
+.reperes dd { margin: 0; color: var(--encre-douce); max-width: 34ch; }
+.reperes__grand { display: block; font-family: var(--titre); font-weight: 700; font-variation-settings: "opsz" 72, "SOFT" 0, "WONK" 0; font-size: clamp(1.8rem, 1.3rem + 1.8vw, 2.8rem); line-height: 1.05; color: var(--marque); margin-bottom: 10px; }
+@media (max-width: 760px) {
+  .zone { grid-template-columns: 1fr; }
+  .reperes { grid-template-columns: 1fr; }
+  .reperes > div, .reperes > div + div { padding: 22px 0; border-left: 0; border-bottom: 1px solid rgb(var(--ligne) / 0.2); }
+}
+.organise { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(28px, 5vw, 80px); align-items: center; }
+.organise__photos { display: grid; grid-template-columns: 1.2fr 1fr; grid-template-rows: 1fr 1fr; gap: 14px; aspect-ratio: 1 / 1.05; }
+.organise__photos img { width: 100%; height: 100%; object-fit: cover; border-radius: var(--rayon-petit); box-shadow: var(--ombre); }
+.organise__photos .organise__grande { grid-row: span 2; border-radius: var(--rayon); }
+.organise__texte h2 { margin-bottom: 0.6em; }
+.organise__liste { list-style: none; margin: 0 0 28px; padding: 0; border-top: 1px solid rgb(var(--ligne) / 0.2); }
+.organise__liste li { padding: 16px 0 16px 34px; border-bottom: 1px solid rgb(var(--ligne) / 0.2); position: relative; font-size: 1.05rem; }
+.organise__liste li::before { content: ""; position: absolute; left: 4px; top: 1.45em; width: 14px; height: 2px; background: var(--terre); }
+.organise__liste strong { color: var(--marque); }
+.organise__note { font-size: 1.08rem; }
+@media (max-width: 860px) { .organise { grid-template-columns: 1fr; } .organise__photos { aspect-ratio: 4 / 3; } }
+
+/* Itinéraire : carte seule, le nom de l'étape apparaît au survol */
+.itin--seule { grid-template-columns: 1fr; max-width: 920px; margin: 0 auto; }
+.itin__consigne { margin: 0.6em auto 0; color: var(--encre-douce); }
+.itin__consigne--doigt { display: none; }
+@media (hover: none) { .itin__consigne--souris { display: none; } .itin__consigne--doigt { display: inline; } }
+.itin__pin:focus { outline: none; }
+.itin__pin:focus-visible circle { stroke: var(--terre); stroke-width: 5; }
+.itin__etiquette { font-size: 1rem; padding: 10px 18px; box-shadow: var(--ombre); }
+.section__entete--centre { text-align: center; }
+.section__entete--centre p { margin-left: auto; margin-right: auto; }
+
+/* ---------- Réceptif ---------- */
+.zone--texte-seul { align-items: start; }
+.zone--texte-seul h2 { font-size: clamp(2rem, 1.4rem + 2.4vw, 3.4rem); }
+.zone--texte-seul .zone__texte p:not(.surtitre) { font-size: 1.08rem; }
+.zone--texte-seul .zone__texte h2 { margin-bottom: 0; }
+.services { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(28px, 4vw, 48px) clamp(24px, 4vw, 56px); }
+.services li { border-top: 2px solid var(--terre); padding-top: 20px; }
+.services h3 { font-size: clamp(1.3rem, 1.1rem + 0.6vw, 1.6rem); color: var(--marque); margin-bottom: 0.5em; }
+.services p { margin: 0; }
+.services a { color: var(--marque); font-weight: 600; }
+.section--forte .heros__actions { margin-top: 24px; }
+@media (max-width: 900px) { .services { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .services { grid-template-columns: 1fr; } }
+.services--deux { grid-template-columns: repeat(2, 1fr); max-width: 980px; }
+@media (max-width: 560px) { .services--deux { grid-template-columns: 1fr; } }
+.etapes--quatre { grid-template-columns: repeat(4, 1fr); }
+.etapes--quatre::before { right: calc(25% - var(--pastille) / 2); }
+.js .etapes--quatre[data-apparition].est-visible li:nth-child(4) { transition-delay: 1.3s; }
+@media (max-width: 1000px) and (min-width: 761px) { .etapes--quatre { grid-template-columns: repeat(2, 1fr); row-gap: 48px; } .etapes--quatre::before { display: none; } }
+@media (max-width: 760px) { .etapes--quatre { grid-template-columns: 1fr; } .etapes--quatre::before { display: none; } }
+
+/* Réceptif : récit (le toh, la fondatrice) */
+.recit { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: clamp(28px, 6vw, 96px); align-items: center; }
+.recit--inverse .recit__photo { order: 2; }
+.recit__photo { margin: 0; }
+.recit__photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 25%; border-radius: var(--rayon); box-shadow: var(--ombre); }
+.recit__photo--symbole { display: grid; place-items: center; aspect-ratio: 4 / 5; border-radius: var(--rayon); background: var(--fond); }
+.recit__photo--symbole img { width: 55%; aspect-ratio: 1; object-fit: contain; box-shadow: none; border-radius: 0; }
+.recit__texte h2 { margin-bottom: 0.6em; }
+.recit__texte p:not(.surtitre):not(.histoire__signature) { font-size: 1.08rem; }
+.recit .histoire__signature { font-size: 2.2rem; line-height: 1; color: var(--mot-script); margin-top: 0.3em; }
+@media (max-width: 860px) { .recit { grid-template-columns: 1fr; } .recit--inverse .recit__photo { order: 0; } .recit__photo img, .recit__photo--symbole { aspect-ratio: 4 / 3; } }
+.recit__photo--toh img { object-position: 30% 40%; }
+/* Réceptif : présentation et interlocutrice dans une même section */
+.presentation { display: grid; grid-template-columns: 1.25fr 0.75fr; gap: clamp(32px, 6vw, 88px); align-items: center; }
+.presentation__texte h2 { font-size: clamp(2rem, 1.4rem + 2.4vw, 3.4rem); margin-bottom: 0.6em; }
+.presentation__texte > p:not(.surtitre) { font-size: 1.08rem; }
+.engagements { display: grid; grid-template-columns: repeat(3, auto); justify-content: start; gap: 0; margin: 32px 0 0; border-top: 1px solid rgb(var(--ligne) / 0.2); }
+.engagements > div { padding: 18px 28px 0 0; }
+.engagements > div + div { padding-left: 28px; border-left: 1px solid rgb(var(--ligne) / 0.2); }
+.engagements dt { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent-texte); margin-bottom: 4px; }
+.engagements dd { margin: 0; font-family: var(--titre); font-weight: 700; font-variation-settings: "opsz" 72, "SOFT" 0, "WONK" 0; font-size: 1.25rem; color: var(--marque); }
+.interlocutrice { padding: clamp(24px, 3vw, 36px); border-radius: var(--rayon-carte); background: var(--forte); color: var(--sur-forte); box-shadow: var(--ombre); }
+.interlocutrice img { width: 112px; height: 112px; border-radius: 50%; object-fit: cover; object-position: 50% 22%; border: 3px solid var(--accent); margin-bottom: 20px; }
+.interlocutrice .surtitre { color: var(--accent); margin-bottom: 6px; }
+.interlocutrice h3 { font-size: 1.9rem; color: var(--sur-forte); }
+.interlocutrice__role { margin: 4px 0 14px; font-size: 0.92rem; font-weight: 600; color: var(--mot-script-fonce); }
+.interlocutrice p:not(.surtitre):not(.interlocutrice__role) { margin: 0 0 0.8em; color: var(--sur-forte-doux); font-size: 0.98rem; }
+.interlocutrice p:last-child { margin-bottom: 0; }
+.interlocutrice strong { color: var(--sur-forte); }
+@media (max-width: 900px) { .presentation { grid-template-columns: 1fr; } }
+@media (max-width: 560px) { .engagements { grid-template-columns: 1fr; } .engagements > div, .engagements > div + div { padding: 14px 0; border-left: 0; border-bottom: 1px solid rgb(var(--ligne) / 0.2); } }
