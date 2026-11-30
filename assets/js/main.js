@@ -3,6 +3,14 @@
 (function () {
   var reduit = window.matchMedia("(prefers-reduced-motion: reduce)");
 
+  // Textes affichés par le script, selon la langue de la page (fr, en, es)
+  var LANGUE = (document.documentElement.lang || "fr").slice(0, 2);
+  var TEXTES = {
+    fr: { voir: "Voir les détails", masquer: "Masquer les détails" },
+    en: { voir: "See the details", masquer: "Hide the details" },
+    es: { voir: "Ver los detalles", masquer: "Ocultar los detalles" }
+  }[LANGUE] || { voir: "Voir les détails", masquer: "Masquer les détails" };
+
   // Menu mobile
   var bouton = document.querySelector(".entete__menu");
   var nav = document.getElementById("nav");
@@ -20,7 +28,7 @@
     b.addEventListener("click", function () {
       var ouvert = zone.classList.toggle("est-ouvert");
       b.setAttribute("aria-expanded", ouvert ? "true" : "false");
-      libelle.textContent = ouvert ? "Masquer les détails" : "Voir les détails";
+      libelle.textContent = ouvert ? TEXTES.masquer : TEXTES.voir;
     });
   });
 

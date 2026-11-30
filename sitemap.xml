@@ -1,7 +1,75 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://tohtours.com/</loc></url>
-  <url><loc>https://tohtours.com/excursions.html</loc></url>
-  <url><loc>https://tohtours.com/organisation.html</loc></url>
-  <url><loc>https://tohtours.com/receptif.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://tohtours.com/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tohtours.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tohtours.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tohtours.com/es/"/>
+  </url>
+  <url>
+    <loc>https://tohtours.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tohtours.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tohtours.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tohtours.com/es/"/>
+  </url>
+  <url>
+    <loc>https://tohtours.com/es/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tohtours.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tohtours.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tohtours.com/es/"/>
+  </url>
+  <url>
+    <loc>https://tohtours.com/excursions.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tohtours.com/excursions.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tohtours.com/en/excursions.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tohtours.com/es/excursions.html"/>
+  </url>
+  <url>
+    <loc>https://tohtours.com/en/excursions.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tohtours.com/excursions.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tohtours.com/en/excursions.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tohtours.com/es/excursions.html"/>
+  </url>
+  <url>
+    <loc>https://tohtours.com/es/excursions.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tohtours.com/excursions.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tohtours.com/en/excursions.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tohtours.com/es/excursions.html"/>
+  </url>
+  <url>
+    <loc>https://tohtours.com/organisation.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tohtours.com/organisation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tohtours.com/en/organisation.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tohtours.com/es/organisation.html"/>
+  </url>
+  <url>
+    <loc>https://tohtours.com/en/organisation.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tohtours.com/organisation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tohtours.com/en/organisation.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tohtours.com/es/organisation.html"/>
+  </url>
+  <url>
+    <loc>https://tohtours.com/es/organisation.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tohtours.com/organisation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tohtours.com/en/organisation.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tohtours.com/es/organisation.html"/>
+  </url>
+  <url>
+    <loc>https://tohtours.com/receptif.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tohtours.com/receptif.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tohtours.com/en/receptif.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tohtours.com/es/receptif.html"/>
+  </url>
+  <url>
+    <loc>https://tohtours.com/en/receptif.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tohtours.com/receptif.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tohtours.com/en/receptif.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tohtours.com/es/receptif.html"/>
+  </url>
+  <url>
+    <loc>https://tohtours.com/es/receptif.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tohtours.com/receptif.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tohtours.com/en/receptif.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tohtours.com/es/receptif.html"/>
+  </url>
 </urlset>
