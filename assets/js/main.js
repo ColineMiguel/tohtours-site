@@ -22,6 +22,25 @@
     });
   }
 
+  // Sélecteur de langue : menu déroulant (ordinateur)
+  document.querySelectorAll(".langues").forEach(function (menu) {
+    var bouton = menu.querySelector(".langues__bouton");
+    if (!bouton) return;
+    var basculer = function (ouvrir) {
+      menu.classList.toggle("est-ouvert", ouvrir);
+      bouton.setAttribute("aria-expanded", ouvrir ? "true" : "false");
+    };
+    bouton.addEventListener("click", function (e) {
+      e.stopPropagation();
+      basculer(!menu.classList.contains("est-ouvert"));
+    });
+    document.addEventListener("click", function (e) { if (!menu.contains(e.target)) basculer(false); });
+    menu.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && menu.classList.contains("est-ouvert")) { basculer(false); bouton.focus(); }
+    });
+    menu.addEventListener("focusout", function (e) { if (!menu.contains(e.relatedTarget)) basculer(false); });
+  });
+
   // Circuits : « Voir les détails » déroule la description et le programme
   document.querySelectorAll(".circuit__basculer").forEach(function (b) {
     var zone = document.getElementById(b.getAttribute("aria-controls"));

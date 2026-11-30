@@ -1,0 +1,3 @@
+Drapeaux fr.svg et gb.svg : flag-icons (https://github.com/lipis/flag-icons), licence MIT,
+Copyright (c) 2013 Panayiotis Lipiridis.
+mx.svg : version simplifiée dessinée pour ce site.

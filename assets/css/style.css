@@ -807,22 +807,54 @@ p { margin: 0 0 1em; max-width: 68ch; }
 @media (max-width: 900px) { .presentation { grid-template-columns: 1fr; } }
 @media (max-width: 560px) { .engagements { grid-template-columns: 1fr; } .engagements > div, .engagements > div + div { padding: 14px 0; border-left: 0; border-bottom: 1px solid rgb(var(--ligne) / 0.2); } }
 
-/* ---------- Sélecteur de langue FR / EN / ES ---------- */
+/* ---------- Sélecteur de langue : menu déroulant avec drapeaux ---------- */
 @media (min-width: 901px) { .nav { display: flex; align-items: center; gap: clamp(14px, 2vw, 30px); } }
-.langues { display: flex; align-items: center; gap: 2px; padding-left: clamp(10px, 1.4vw, 20px); border-left: 1px solid rgb(var(--ligne) / 0.2); }
-.nav .langues a {
-  justify-content: center; min-width: 32px; min-height: 32px; padding: 0 4px;
-  font-size: 0.78rem; letter-spacing: 0.06em; font-weight: 600;
-  color: var(--encre-douce); border-radius: var(--rayon-mini);
+.langues { position: relative; }
+.langues img { width: 20px; height: 20px; border-radius: 50%; flex: none; box-shadow: 0 0 0 1px rgb(var(--ligne) / 0.15); }
+.langues__bouton {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 12px 0 8px;
+  border: 1px solid rgb(var(--ligne) / 0.18); border-radius: 999px; background: var(--carte);
+  font: 600 0.85rem var(--texte); letter-spacing: 0.04em; color: var(--marque); cursor: pointer;
+  transition: border-color 0.3s, box-shadow 0.3s;
 }
-.nav .langues a::after { display: none; }
-.nav .langues a:hover { color: var(--marque); background: rgb(var(--ligne) / 0.07); }
-.nav .langues a[aria-current="true"] { color: var(--sur-forte); background: var(--marque); }
+.langues__bouton:hover, .langues.est-ouvert .langues__bouton { border-color: rgb(var(--ligne) / 0.4); box-shadow: 0 6px 18px -12px rgb(var(--voile) / 0.6); }
+.langues__chevron { width: 14px; height: 14px; transition: transform 0.35s var(--sortie); }
+.langues.est-ouvert .langues__chevron { transform: rotate(180deg); }
+.langues__liste {
+  position: absolute; top: calc(100% + 10px); right: 0; z-index: 60; min-width: 190px;
+  margin: 0; padding: 6px; list-style: none; background: var(--carte);
+  border: 1px solid rgb(var(--ligne) / 0.12); border-radius: var(--rayon-petit);
+  box-shadow: 0 22px 44px -22px rgb(var(--voile) / 0.55);
+  opacity: 0; visibility: hidden; transform: translateY(-6px) scale(0.98); transform-origin: top right;
+  transition: opacity 0.25s, transform 0.35s var(--sortie), visibility 0s linear 0.35s;
+}
+.langues.est-ouvert .langues__liste, html:not(.js) .langues:focus-within .langues__liste {
+  opacity: 1; visibility: visible; transform: none; transition: opacity 0.25s, transform 0.35s var(--sortie), visibility 0s;
+}
+.nav .langues__liste a {
+  display: flex; align-items: center; gap: 12px; width: 100%; padding: 10px 12px; border-radius: var(--rayon-mini);
+  font-size: 0.95rem; font-weight: 600; color: var(--encre);
+}
+.nav .langues__liste a::after { display: none; }
+.nav .langues__liste a:hover { background: rgb(var(--ligne) / 0.07); color: var(--marque); }
+.nav .langues__liste a[aria-current="true"] { color: var(--marque); }
+.nav .langues__liste a[aria-current="true"]::before {
+  content: ""; order: 3; margin-left: auto; width: 8px; height: 8px; border-radius: 50%; background: var(--accent);
+}
 @media (max-width: 900px) {
-  .langues { gap: 8px; padding: 4px var(--gouttiere) 20px; border-left: 0; }
-  .nav .langues a { width: auto; min-width: 48px; min-height: 44px; padding: 0 12px; font-size: 0.9rem; border: 1px solid rgb(var(--ligne) / 0.2); }
-  .nav .langues a[aria-current="true"] { border-color: var(--marque); }
+  .langues { padding: 4px var(--gouttiere) 20px; }
+  .langues__bouton { display: none; }
+  .langues__liste {
+    position: static; display: flex; gap: 8px; min-width: 0; padding: 0; background: none; border: 0; box-shadow: none;
+    opacity: 1; visibility: visible; transform: none;
+  }
+  .nav .langues__liste a {
+    width: auto; padding: 10px 14px; border: 1px solid rgb(var(--ligne) / 0.2); border-radius: 999px; font-size: 0.9rem;
+  }
+  .nav .langues__liste a[aria-current="true"] { border-color: var(--marque); background: rgb(var(--ligne) / 0.06); }
+  .nav .langues__liste a[aria-current="true"]::before { display: none; }
 }
+@media (prefers-reduced-motion: reduce) { .langues__liste, .langues__chevron { transition: none; } }
 .nav a { white-space: nowrap; }
 @media (min-width: 901px) and (max-width: 1080px) {
   .entete .bouton--whatsapp { display: none; }
@@ -834,3 +866,8 @@ p { margin: 0 0 1em; max-width: 68ch; }
 /* Activités à la carte : bouton WhatsApp seul, à droite */
 .bouton.carte__whatsapp { display: flex; width: 48px; min-height: 48px; height: 48px; padding: 0; margin-left: auto; border-radius: 50%; }
 .carte__whatsapp svg { width: 22px; height: 22px; }
+/* La liste des langues n'hérite pas de la mise en page du menu */
+.nav .langues__liste { display: block; gap: 0; }
+@media (max-width: 900px) {
+  .nav .langues__liste { display: flex; flex-direction: row; flex-wrap: wrap; gap: 8px; padding: 0; }
+}
