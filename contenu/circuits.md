@@ -10,7 +10,7 @@ Une immersion courte mais complète au cœur de Yalcobá, entre nature, culture 
 
 - **9 h** : rencontre avec Maritza et ses abeilles mélipones, dégustation de miel
 - **10 h 30** : baignade au cénote Xcanahaltun ou Chaachab
-- **12 h** : repas traditionnel chez une famille du village
+- **12 h** : repas traditionnel chez une famille du village. Option végétarienne disponible.
 - **13 h** : fin de l'excursion
 
 ## Journée complète Immersion
@@ -19,11 +19,11 @@ Une immersion courte mais complète au cœur de Yalcobá, entre nature, culture 
 
 Une journée pour vivre au rythme du village, entre cuisine, nature et savoir-faire traditionnels, au contact de plusieurs familles de la communauté.
 
-- **9 h** : atelier de cuisine traditionnelle avec une famille (recado, tortillas faites à la main)
+- **9 h** : atelier de cuisine traditionnelle avec une famille du village. Apprenez à préparer un repas traditionnel aux côtés des femmes de la famille qui vous reçoit, autour du feu de bois où cuisent les tortillas. Option végétarienne disponible.
 - **10 h** : découverte des abeilles mélipones et dégustation de miel
 - **11 h** : baignade au cénote Xcanahaltun ou Chaachab
 - **12 h 30** : repas préparé pendant l'atelier
-- **14 h** : atelier d'artisanat avec les artisanes du village (attrape-rêves ou bracelet)
+- **14 h** : atelier d'artisanat avec une artisane (attrape-rêves)
 - **16 h** : fin de l'excursion
 
 Horaires indicatifs, l'ordre peut être adapté à la météo et à vos envies.
