@@ -767,3 +767,15 @@ p { margin: 0 0 1em; max-width: 68ch; }
 .js .etapes--quatre[data-apparition].est-visible li:nth-child(4) { transition-delay: 1.3s; }
 @media (max-width: 1000px) and (min-width: 761px) { .etapes--quatre { grid-template-columns: repeat(2, 1fr); row-gap: 48px; } .etapes--quatre::before { display: none; } }
 @media (max-width: 760px) { .etapes--quatre { grid-template-columns: 1fr; } .etapes--quatre::before { display: none; } }
+
+/* Réceptif : récit (le toh, la fondatrice) */
+.recit { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: clamp(28px, 6vw, 96px); align-items: center; }
+.recit--inverse .recit__photo { order: 2; }
+.recit__photo { margin: 0; }
+.recit__photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 25%; border-radius: var(--rayon); box-shadow: var(--ombre); }
+.recit__photo--symbole { display: grid; place-items: center; aspect-ratio: 4 / 5; border-radius: var(--rayon); background: var(--fond); }
+.recit__photo--symbole img { width: 55%; aspect-ratio: 1; object-fit: contain; box-shadow: none; border-radius: 0; }
+.recit__texte h2 { margin-bottom: 0.6em; }
+.recit__texte p:not(.surtitre):not(.histoire__signature) { font-size: 1.08rem; }
+.recit .histoire__signature { font-size: 2.2rem; line-height: 1; color: var(--mot-script); margin-top: 0.3em; }
+@media (max-width: 860px) { .recit { grid-template-columns: 1fr; } .recit--inverse .recit__photo { order: 0; } .recit__photo img, .recit__photo--symbole { aspect-ratio: 4 / 3; } }
