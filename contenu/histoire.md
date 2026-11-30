@@ -5,7 +5,7 @@ Notre histoire
 Une agence locale et francophone, au cœur du Yucatán
 
 ## Le mot de la fondatrice
-Française, je me suis installée au Yucatán en 2022. J'y ai d'abord travaillé aux côtés d'une ONG auprès des familles de Yalcobá, sur des projets d'agroforesterie, de méliponiculture et de tourisme rural.
+En 2022, j'ai quitté la France pour poser mes valises au Yucatán. J'y ai d'abord travaillé aux côtés d'une ONG auprès des familles de Yalcobá, sur des projets d'agroforesterie, de méliponiculture et de tourisme rural.
 
 Cette collaboration dans la durée a créé des liens de confiance avec la communauté. C'est sur ces liens que j'ai fondé Toh Tours Yucatán, pour vous faire découvrir le Yucatán maya de l'intérieur.
 
