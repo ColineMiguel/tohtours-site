@@ -57,7 +57,7 @@ T = {
 "Toh Tours Yucatán, accueil": ("Toh Tours Yucatán, home", "Toh Tours Yucatán, inicio"),
 "Menu principal": ("Main menu", "Menú principal"),
 "[[0]] Menu": ("[[0]] Menu", "[[0]] Menú"),
-"Le cénote Xcanahaltun, son eau turquoise et ses stalactites, vu depuis l'escalier d'accès": ("The Xcanahaltun cenote, with its turquoise water and stalactites, seen from the entrance stairs", "El cenote Xcanahaltun, con su agua turquesa y sus estalactitas, visto desde la escalera de acceso"),
+"Un cénote, son eau turquoise et ses stalactites, vu depuis l'escalier d'accès": ("A cenote, with its turquoise water and stalactites, seen from the entrance stairs", "Un cenote, con su agua turquesa y sus estalactitas, visto desde la escalera de acceso"),
 "Nos offres": ("What we offer", "Nuestra oferta"),
 "Des voyageurs se baignent dans un cénote, sous les stalactites et une ouverture sur le ciel": ("Travellers swimming in a cenote, under stalactites and an opening to the sky", "Viajeros nadando en un cenote, bajo las estalactitas y una apertura al cielo"),
 "Ponton et palapas sur la lagune turquoise de Bacalar": ("Jetty and palapas on the turquoise lagoon of Bacalar", "Muelle y palapas en la laguna turquesa de Bacalar"),
