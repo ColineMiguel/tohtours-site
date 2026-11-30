@@ -780,3 +780,11 @@ p { margin: 0 0 1em; max-width: 68ch; }
 .recit .histoire__signature { font-size: 2.2rem; line-height: 1; color: var(--mot-script); margin-top: 0.3em; }
 @media (max-width: 860px) { .recit { grid-template-columns: 1fr; } .recit--inverse .recit__photo { order: 0; } .recit__photo img, .recit__photo--symbole { aspect-ratio: 4 / 3; } }
 .recit__photo--toh img { object-position: 30% 40%; }
+/* Réceptif : interlocutrice en format compact */
+.section--compacte { padding-block: 0 clamp(48px, 7vw, 88px); }
+.interlocutrice { display: grid; grid-template-columns: 150px 1fr; gap: clamp(20px, 4vw, 48px); align-items: center; }
+.interlocutrice > div { max-width: 780px; }
+.interlocutrice img { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; object-position: 50% 22%; box-shadow: var(--ombre); }
+.interlocutrice h2 { font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2.2rem); margin-bottom: 0.4em; }
+.interlocutrice p:not(.surtitre) { margin: 0; }
+@media (max-width: 560px) { .interlocutrice { grid-template-columns: 1fr; } .interlocutrice img { width: 110px; height: 110px; } }
