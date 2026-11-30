@@ -830,3 +830,7 @@ p { margin: 0 0 1em; max-width: 68ch; }
 
 /* Mentions discrètes (option végétarienne) */
 .programme em, .carte__detail em { color: var(--encre-douce); }
+
+/* Activités à la carte : bouton WhatsApp seul, à droite */
+.bouton.carte__whatsapp { display: flex; width: 48px; min-height: 48px; height: 48px; padding: 0; margin-left: auto; border-radius: 50%; }
+.carte__whatsapp svg { width: 22px; height: 22px; }

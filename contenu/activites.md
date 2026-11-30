@@ -1,12 +1,12 @@
 # Activités à la carte
 
-Toutes privées, à partir de 2 personnes. Tarif : sur devis.
+Toutes privées, à partir de 2 personnes. Tarif : sur devis (demande par WhatsApp).
 
 - **Cénote** (environ 1 h) : Baignade et explications sur la formation des cénotes.
-- **Visite des abeilles mélipones** (environ 1 h 30) : rencontre avec Maritza et ses abeilles mélipones, une espèce endémique de la région. Elles n'ont pas de dard et sont donc inoffensives. Autrefois menacées de disparition, elles ont besoin qu'on les aide et qu'on les protège. Ouverture d'une ruche si la météo le permet, dégustation de miel.
-- **Atelier savon au miel de mélipone** (environ 1 h 30) : fabrication de son propre savon, à emporter.
-- **Atelier d'artisanat** (environ 1 h 30) : attrape-rêves ou bracelet avec une famille du village, adapté aux enfants.
-- **Atelier de cuisine traditionnelle** (environ 1 h 30) : avec une famille du village, apprenez à préparer un repas traditionnel aux côtés des femmes de la famille : recado, tortillas faites à la main, puis repas partagé. Option végétarienne disponible.
-- **Repas traditionnel chez l'habitant** (environ 1 h) : repas fait maison et tortilla à fabriquer soi-même.
-- **Milpa et agriculture durable** (environ 2 h à 2 h 30, trajets compris) : rencontre avec un agriculteur, atelier de semis.
-- **Randonnée dans la jungle maya** (environ 2 h, trajets compris) : plantes médicinales, légendes, cénote sec.
+- **Visite des abeilles mélipones** (environ 1 h 30) : Rencontre avec Maritza et ses abeilles mélipones, une espèce endémique de la région, sacrée pour les Mayas. Elles n'ont pas de dard et sont donc inoffensives : vous pouvez les approcher sans crainte. Ouverture d'une ruche si la météo le permet, puis dégustation de miel.
+- **Atelier savon au miel de mélipone** (environ 1 h 30) : Après une rapide présentation des ruches et des abeilles mélipones, vous participez avec Maritza à la préparation de savons bio au miel de mélipone. Chacun repart avec son savon.
+- **Atelier d'artisanat** (environ 1 h 30) : Chez une famille locale, aux côtés d'une artisane, vous fabriquez votre propre attrape-rêves. Un atelier ludique, idéal avec des enfants. Chacun repart avec sa création.
+- **Atelier de cuisine traditionnelle** (environ 1 h 30) : Dans la cuisine d'une famille du village, les femmes de la maison vous apprennent à préparer un repas traditionnel : le recado, ce mélange d'épices typique du Yucatán, puis les tortillas façonnées à la main et cuites au feu de bois. Le repas se partage ensuite en famille, autour de la table. Option végétarienne disponible.
+- **Repas traditionnel chez l'habitant** (environ 1 h) : Une famille du village vous ouvre sa porte pour partager un repas fait maison, préparé selon les recettes de la région. Avant de passer à table, vous mettez la main à la pâte en façonnant vous-même votre tortilla. Un moment simple et chaleureux pour échanger sur la vie au village. Option végétarienne disponible.
+- **Milpa et agriculture durable** (environ 2 h à 2 h 30, trajets compris) : Un agriculteur du village vous fait découvrir la milpa, le mode de culture traditionnel hérité des Mayas : les plantes y poussent ensemble, en harmonie, et s'entraident. Vous essayez ensuite de planter vous-même les graines. La visite se poursuit avec une autre façon de cultiver, qui consiste à recréer une forêt, mais comestible, avec des arbres fruitiers. L'occasion de découvrir les fruits et légumes qui poussent dans la région.
+- **Randonnée dans la jungle maya** (environ 2 h, trajets compris) : Une marche dans la jungle pour découvrir la faune et la flore, les plantes des remèdes traditionnels et les légendes qui les accompagnent, jusqu'à un cénote sec. En chemin, ce sont les savoirs transmis et hérités des Mayas qui se dévoilent. Niveau facile, mais la chaleur et l'humidité peuvent rendre la marche plus exigeante selon la saison.
