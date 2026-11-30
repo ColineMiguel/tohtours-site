@@ -8,7 +8,7 @@ Tous nos circuits sont privés, accompagnés en français (anglais et espagnol p
 
 Une immersion courte mais complète au cœur de Yalcobá, entre nature, culture et gastronomie. Réalisable le matin comme l'après-midi, idéale à combiner avec Ek Balam ou Chichén Itzá.
 
-- **9 h** : rencontre avec Maritza et ses abeilles mélipones, dégustation de miel
+- **9 h** : rencontre avec Maritza et ses abeilles mélipones, endémiques de la région et sacrées pour les Mayas. Elles n'ont pas de dard : la visite est sans risque. Dégustation de miel
 - **10 h 30** : baignade dans un cénote
 - **12 h** : repas traditionnel chez une famille du village. Option végétarienne disponible.
 - **13 h** : fin de l'excursion
