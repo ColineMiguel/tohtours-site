@@ -8,8 +8,8 @@ Votre voyage au Yucatán, conçu sur mesure et accompagné de A à Z.
 ## L'essentiel
 - Zone : uniquement la péninsule du Yucatán. Séjours de 1 à 3 semaines.
 - Pour qui : couples, familles et groupes, à partir de 2 personnes.
-- Ce que j'organise : les hébergements chez des partenaires de confiance francophones, les transferts ou la location de voiture, les activités, souvent avec le petit-déjeuner compris (demi-pension). Un service de conciergerie et de suivi des voyageurs une fois sur place.
-- Un voyage est toujours personnalisé : on construit les activités ensemble selon vos envies. Prix : à partir de 2 000 € par personne, hors vols internationaux, base 2 personnes ; devis sur mesure.
+- Ce que j'organise : les hébergements chez des partenaires de confiance francophones, la location de voiture ou les transferts, les activités, souvent avec le petit-déjeuner compris (demi-pension). Un service de conciergerie et de suivi des voyageurs une fois sur place.
+- Un voyage est toujours personnalisé : on construit les activités ensemble selon vos envies. Prix : à partir de 2 000 € par personne, en demi-pension, hors vols internationaux, base 2 personnes ; devis sur mesure.
 
 ## Vos envies
 - Culture et rencontres locales
