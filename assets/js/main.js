@@ -280,6 +280,45 @@
     document.addEventListener("click", function () { if (!survol.matches) montrer(null); });
   });
 
+  // Excursions : carte d'accès à Yalcobá (trajets qui se dessinent, temps au survol)
+  document.querySelectorAll("[data-trajets]").forEach(function (bloc) {
+    var carte = bloc.querySelector(".trajets__carte");
+    var etiquette = bloc.querySelector(".trajets__etiquette");
+    var boutons = bloc.querySelectorAll(".trajets__lieu");
+    var marques = bloc.querySelectorAll("[data-lieu]");
+    var vb = carte.viewBox.baseVal;
+    var montrer = function (lieu) {
+
+      marques.forEach(function (m) { m.classList.toggle("est-actif", m.dataset.lieu === lieu); });
+      if (!lieu) { etiquette.classList.remove("est-visible"); return; }
+      var b = bloc.querySelector('.trajets__lieu[data-lieu="' + lieu + '"]');
+      var px = (parseFloat(b.dataset.x) - vb.x) / vb.width * 100;
+      etiquette.textContent = b.querySelector(".trajets__nom").textContent + " · " + b.querySelector(".trajets__temps").textContent;
+      etiquette.style.setProperty("--ex", Math.min(Math.max(px, 16), 84) + "%");
+      etiquette.style.setProperty("--ey", ((parseFloat(b.dataset.y) - vb.y) / vb.height * 100) + "%");
+      etiquette.classList.add("est-visible");
+    };
+    var survol = window.matchMedia("(hover: hover)");
+    var relier = function (el, lieu) {
+      el.addEventListener("mouseenter", function () { if (survol.matches) montrer(lieu); });
+      el.addEventListener("mouseleave", function () { if (survol.matches) montrer(null); });
+      el.addEventListener("click", function (e) { e.stopPropagation(); montrer(lieu); });
+    };
+    boutons.forEach(function (b) {
+      relier(b, b.dataset.lieu);
+      b.addEventListener("focus", function () { montrer(b.dataset.lieu); });
+      b.addEventListener("blur", function () { montrer(null); });
+    });
+    bloc.querySelectorAll(".trajets__ville").forEach(function (v) { relier(v, v.dataset.lieu); });
+    document.addEventListener("click", function () { if (!survol.matches) montrer(null); });
+    if ("IntersectionObserver" in window) {
+      var obs = new IntersectionObserver(function (e) {
+        if (e[0].isIntersecting) { bloc.classList.add("est-trace"); obs.disconnect(); }
+      }, { threshold: 0.3 });
+      obs.observe(carte);
+    } else { bloc.classList.add("est-trace"); }
+  });
+
   // Les avis ne défilent que lorsqu'ils sont à l'écran
   if ("IntersectionObserver" in window) {
     var obsAvis = new IntersectionObserver(function (entrees) {

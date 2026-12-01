@@ -871,3 +871,47 @@ p { margin: 0 0 1em; max-width: 68ch; }
 @media (max-width: 900px) {
   .nav .langues__liste { display: flex; flex-direction: row; flex-wrap: wrap; gap: 8px; padding: 0; }
 }
+
+/* ---------- Excursions : accès à Yalcobá (carte des temps de trajet) ---------- */
+.trajets { display: grid; grid-template-columns: 1.5fr 1fr; gap: clamp(24px, 4vw, 56px); align-items: center; }
+.trajets__cadre { background: #b9e0d9; }
+.trajets__carte { display: block; width: 100%; height: auto; }
+.trajets__trajet {
+  fill: none; stroke: var(--marque); stroke-width: 2.2; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1;
+  opacity: 0.45; transition: stroke 0.3s, stroke-width 0.3s, opacity 0.3s;
+}
+.trajets.est-trace .trajets__trajet { animation: trajets-trace 1.1s var(--sortie) forwards; animation-delay: calc(0.35s + var(--i) * 0.16s); }
+@keyframes trajets-trace { to { stroke-dashoffset: 0; } }
+.trajets__trajet.est-actif { stroke: var(--terre); stroke-width: 4; opacity: 1; }
+.trajets__ville { cursor: pointer; }
+.trajets__ville circle { fill: var(--marque); stroke: var(--fond); stroke-width: 2.5; transition: fill 0.3s, r 0.3s var(--sortie); }
+.trajets__ville text, .trajets__yalcoba text { font-family: var(--texte); font-weight: 700; font-size: 14px; fill: var(--marque); paint-order: stroke; stroke: var(--fond); stroke-width: 4px; stroke-linejoin: round; pointer-events: none; }
+.trajets__ville.est-actif circle { fill: var(--terre); r: 10px; }
+.trajets__ville.est-actif text { fill: var(--terre); }
+.trajets__yalcoba text { font-family: var(--titre); font-size: 22px; }
+.trajets__centre { fill: var(--accent); stroke: var(--fond); stroke-width: 3.5; }
+.trajets__onde { fill: var(--accent); transform-box: fill-box; transform-origin: center; animation: trajets-onde 2.4s ease-out infinite; }
+@keyframes trajets-onde { from { transform: scale(1); opacity: 0.6; } to { transform: scale(3.2); opacity: 0; } }
+.trajets__etiquette { background: var(--terre); }
+.trajets__titre-liste { font-family: var(--titre); font-size: 1.35rem; color: var(--marque); margin: 0 0 0.6em; }
+.trajets__liste { list-style: none; margin: 0 0 20px; padding: 0; border-top: 1px solid rgb(var(--ligne) / 0.2); }
+.trajets__liste li { border-bottom: 1px solid rgb(var(--ligne) / 0.2); }
+.trajets__lieu {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 16px; width: 100%; padding: 12px 10px; border: 0;
+  background: transparent; color: var(--marque); font: inherit; font-weight: 600; text-align: left; cursor: pointer;
+  border-radius: var(--rayon-mini); transition: background-color 0.25s, transform 0.4s var(--sortie), color 0.25s;
+}
+.trajets__temps { font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--encre-douce); font-weight: 600; }
+.trajets__lieu:hover, .trajets__lieu.est-actif { background: var(--carte); transform: translateX(4px); }
+.trajets__lieu.est-actif, .trajets__lieu.est-actif .trajets__temps { color: var(--terre); }
+.trajets__lieu:focus-visible { outline: 2px solid var(--terre); outline-offset: 2px; }
+.trajets__note { font-size: 0.95rem; color: var(--encre-douce); margin: 0; }
+@media (max-width: 860px) { .trajets { grid-template-columns: 1fr; } .trajets__liste { margin-bottom: 16px; } }
+@media (prefers-reduced-motion: reduce) {
+  .trajets__trajet { stroke-dashoffset: 0; }
+  .trajets.est-trace .trajets__trajet { animation: none; }
+  .trajets__onde { animation: none; opacity: 0; }
+}
+html:not(.js) .trajets__trajet { stroke-dashoffset: 0; }
+@media (max-width: 600px) { .trajets__ville text { font-size: 20px; } .trajets__yalcoba text { font-size: 28px; } .trajets__ville circle { r: 9px; } }
+@media (max-width: 600px) { .trajets__etiquette { font-size: 0.82rem; padding: 6px 12px; transform: translate(-50%, calc(-100% - 16px)); } }
