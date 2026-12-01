@@ -1,5 +1,6 @@
 A='<span class="accent">'
 T = {
+"Voyageurs façonnant des tortillas avec une famille de Yalcobá, dans sa cuisine": ("Travellers shaping tortillas with a Yalcobá family in their kitchen", "Viajeros haciendo tortillas con una familia de Yalcobá en su cocina"),
 "Pendant l'excursion, une guide en huipil brodé montre les arbres à des voyageurs, sur un sentier près d'une palapa": ("During the tour, a guide in an embroidered huipil points out the trees to travellers, on a path near a palapa", "Durante la excursión, una guía con huipil bordado les muestra los árboles a unos viajeros, en un sendero junto a una palapa"),
 "Toh Tours Yucatán : le Yucatán maya, vécu de l'intérieur": ("Toh Tours Yucatán: the Mayan Yucatán, experienced from the inside", "Toh Tours Yucatán: el Yucatán maya, vivido desde dentro"),
 "Aller au contenu": ("Skip to content", "Ir al contenido"),
