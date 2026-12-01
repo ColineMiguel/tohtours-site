@@ -1,10 +1,12 @@
 # Activités à la carte
 
+Envie d'un programme qui vous ressemble ? Composez votre propre circuit en combinant les activités qui vous font envie : nous l'organisons avec vous, au rythme qui vous convient.
+
 Toutes privées, à partir de 2 personnes. Tarif : sur devis (demande par WhatsApp).
 
 - **Cénote** (environ 1 h) : Baignade et explications sur la formation des cénotes.
 - **Visite des abeilles mélipones** (environ 1 h 30) : Rencontre avec Maritza et ses abeilles mélipones, une espèce endémique de la région, sacrée pour les Mayas. Elles n'ont pas de dard et sont donc inoffensives : vous pouvez les approcher sans crainte. Ouverture d'une ruche si la météo le permet, puis dégustation de miel.
-- **Atelier savon au miel de mélipone** (environ 1 h 30) : Après une rapide présentation des ruches et des abeilles mélipones, vous participez avec Maritza à la préparation de savons bio au miel de mélipone. Chacun repart avec son savon.
+- **Atelier savon au miel de mélipone** (environ 1 h 30) : Après une rapide présentation des ruches et des abeilles mélipones, vous participez avec Maritza à la préparation de savons bio au miel de mélipone. Chacun repart avec son savon. Inclut la dégustation de miel.
 - **Atelier d'artisanat** (environ 1 h 30) : Chez une famille locale, aux côtés d'une artisane, vous fabriquez votre propre attrape-rêves. Un atelier ludique, idéal avec des enfants. Chacun repart avec sa création.
 - **Atelier de cuisine traditionnelle** (environ 1 h 30) : Dans la cuisine d'une famille du village, les femmes de la maison vous apprennent à préparer un repas traditionnel : le recado, ce mélange d'épices typique du Yucatán, puis les tortillas façonnées à la main et cuites au feu de bois. Le repas se partage ensuite en famille, autour de la table. Option végétarienne disponible.
 - **Repas traditionnel chez l'habitant** (environ 1 h) : Une famille du village vous ouvre sa porte pour partager un repas fait maison, préparé selon les recettes de la région. Avant de passer à table, vous mettez la main à la pâte (littéralement !) en façonnant vous-même votre tortilla. Un moment simple et chaleureux pour échanger sur la vie au village. Option végétarienne disponible.
