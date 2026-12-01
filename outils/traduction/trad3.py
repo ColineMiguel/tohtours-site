@@ -1,4 +1,6 @@
 T = {
+"Coucher de soleil sur une plage du Yucatán, des baigneurs au bord de l'eau": ("Sunset over a Yucatán beach, with swimmers at the water's edge", "Atardecer en una playa de Yucatán, con bañistas a la orilla del mar"),
+"Deux voyageurs façonnent des tortillas à la main dans une cuisine de Yalcobá": ("Two travellers shaping tortillas by hand in a Yalcobá kitchen", "Dos viajeros hacen tortillas a mano en una cocina de Yalcobá"),
 "Deux voyageuses avec une jeune femme de Yalcobá dans la forêt": ("Two travellers with a young woman from Yalcobá in the forest", "Dos viajeras con una joven de Yalcobá en el monte"),
 "Plage de sable blanc et mer turquoise vue entre les cocotiers": ("White sand beach and turquoise sea seen between coconut palms", "Playa de arena blanca y mar turquesa vista entre las palmeras de coco"),
 "La pyramide de Kukulcán à Chichén Itzá sous un ciel bleu": ("The Kukulcán pyramid at Chichén Itzá under a blue sky", "La pirámide de Kukulcán en Chichén Itzá bajo un cielo azul"),
