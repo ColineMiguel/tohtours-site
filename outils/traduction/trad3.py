@@ -1,4 +1,6 @@
 T = {
+"Une petite fille assise devant une porte en bois colorée, des piments posés sur le seuil": ("A little girl sitting in front of a colourful wooden door, with chillies laid out on the step", "Una niña sentada frente a una puerta de madera de colores, con chiles sobre el escalón"),
+"Une tortue marine nage au-dessus d'un fond de sable turquoise": ("A sea turtle swimming over turquoise sand", "Una tortuga marina nada sobre un fondo de arena turquesa"),
 "Coucher de soleil sur une plage du Yucatán, des baigneurs au bord de l'eau": ("Sunset over a Yucatán beach, with swimmers at the water's edge", "Atardecer en una playa de Yucatán, con bañistas a la orilla del mar"),
 "Deux voyageurs façonnent des tortillas à la main dans une cuisine de Yalcobá": ("Two travellers shaping tortillas by hand in a Yalcobá kitchen", "Dos viajeros hacen tortillas a mano en una cocina de Yalcobá"),
 "Deux voyageuses avec une jeune femme de Yalcobá dans la forêt": ("Two travellers with a young woman from Yalcobá in the forest", "Dos viajeras con una joven de Yalcobá en el monte"),
