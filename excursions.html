@@ -18,7 +18,7 @@
   <link rel="preload" href="assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/fraunces-italic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/style.css?v=11">
+  <link rel="stylesheet" href="assets/css/style.css?v=16">
   <script>document.documentElement.classList.add("js")</script>
   <meta property="og:title" content="Toh Tours Yucatán">
   <meta property="og:description" content="Le Yucatán maya, vécu de l'intérieur. Excursions, voyages sur mesure, réceptif.">
@@ -45,7 +45,7 @@
           <li><a href="receptif.html">Réceptif</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
-        <div class="langues" role="group" aria-label="Langue"><a href="excursions.html" hreflang="fr" lang="fr" title="Français" aria-current="true">FR</a><a href="en/excursions.html" hreflang="en" lang="en" title="English">EN</a><a href="es/excursions.html" hreflang="es" lang="es" title="Español">ES</a></div>
+        <div class="langues"><button class="langues__bouton" type="button" aria-expanded="false" aria-controls="langues-liste" aria-label="Langue : Français"><img src="assets/img/drapeaux/fr.svg" alt="" width="20" height="20"><span>FR</span><svg class="langues__chevron" aria-hidden="true"><use href="assets/img/icones.svg#chevron"/></svg></button><ul class="langues__liste" id="langues-liste" aria-label="Langue"><li><a href="excursions.html" hreflang="fr" lang="fr" aria-current="true"><img src="assets/img/drapeaux/fr.svg" alt="" width="20" height="20"><span>Français</span></a></li><li><a href="en/excursions.html" hreflang="en" lang="en"><img src="assets/img/drapeaux/gb.svg" alt="" width="20" height="20"><span>English</span></a></li><li><a href="es/excursions.html" hreflang="es" lang="es"><img src="assets/img/drapeaux/mx.svg" alt="" width="20" height="20"><span>Español</span></a></li></ul></div>
       </nav>
       <a class="bouton bouton--whatsapp bouton--petit" href="https://wa.me/529851060333">
         <svg aria-hidden="true"><use href="assets/img/icones.svg#whatsapp"/></svg> WhatsApp
@@ -73,7 +73,7 @@
     <section class="section section--forte" id="circuits" aria-label="Les circuits">
       <div class="conteneur circuits">
         <article class="circuit" data-apparition>
-          <div class="circuit__photo"><img src="assets/img/yalcoba_melipona_workshop_01-800.webp" srcset="assets/img/yalcoba_melipona_workshop_01-800.webp 800w, assets/img/yalcoba_melipona_workshop_01-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 50vw" loading="lazy" alt="Dégustation de miel de mélipone versé dans la main" width="800" height="533"></div>
+          <div class="circuit__photo"><img src="assets/img/yalcoba_melipona_visite_01-800.webp" srcset="assets/img/yalcoba_melipona_visite_01-800.webp 800w, assets/img/yalcoba_melipona_visite_01-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 50vw" loading="lazy" alt="Sous une palapa, une ruche d'abeilles mélipones est ouverte devant des voyageurs qui la photographient" width="800" height="535"></div>
           <div class="circuit__corps">
             <h2 class="h3">Demi-journée <span class="accent">Essentiel</span></h2>
             <ul class="circuit__infos"><li>Environ 4 h</li><li>Niveau facile</li><li>Matin ou après-midi</li></ul>
@@ -82,9 +82,9 @@
               <div class="circuit__details-interieur">
               <p>Une immersion courte mais complète au cœur de Yalcobá, entre nature, culture et gastronomie. Réalisable le matin comme l'après-midi, idéale à combiner avec Ek Balam ou Chichén Itzá.</p>
               <ol class="programme">
-              <li><time>9 h</time><span>Rencontre avec Maritza et ses abeilles mélipones, dégustation de miel</span></li>
-              <li><time>10 h 30</time><span>Baignade au cénote Xcanahaltun ou Chaachab</span></li>
-              <li><time>12 h</time><span>Repas traditionnel chez une famille du village</span></li>
+              <li><time>9 h</time><span>Rencontre avec Maritza et ses abeilles mélipones, endémiques de la région et sacrées pour les Mayas. Elles n'ont pas de dard : la visite est sans risque. Dégustation de miel</span></li>
+              <li><time>10 h 30</time><span>Baignade dans un cénote et explications sur sa formation</span></li>
+              <li><time>12 h</time><span>Repas traditionnel chez une famille du village. <em>Option végétarienne disponible.</em></span></li>
               <li><time>13 h</time><span>Fin de l'excursion</span></li>
             </ol>
               </div>
@@ -98,7 +98,7 @@
           </div>
         </article>
         <article class="circuit" data-apparition>
-          <div class="circuit__photo"><img src="assets/img/yalcoba_cooking_workshop_03-800.webp" srcset="assets/img/yalcoba_cooking_workshop_03-800.webp 800w, assets/img/yalcoba_cooking_workshop_03-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 50vw" loading="lazy" alt="Préparation des tortillas sur le comal, au feu de bois" width="800" height="1067"></div>
+          <div class="circuit__photo"><img src="assets/img/yalcoba_handcraft_workshop_01-800.webp" srcset="assets/img/yalcoba_handcraft_workshop_01-800.webp 800w, assets/img/yalcoba_handcraft_workshop_01-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 50vw" loading="lazy" alt="Une artisane du village guide un voyageur pendant l'atelier d'attrape-rêves" width="800" height="533"></div>
           <div class="circuit__corps">
             <h2 class="h3">Journée complète <span class="accent">Immersion</span></h2>
             <ul class="circuit__infos"><li>Environ 7 h</li><li>Niveau facile</li></ul>
@@ -107,11 +107,11 @@
               <div class="circuit__details-interieur">
               <p>Une journée pour vivre au rythme du village, entre cuisine, nature et savoir-faire traditionnels, au contact de plusieurs familles de la communauté.</p>
               <ol class="programme">
-              <li><time>9 h</time><span>Atelier de cuisine traditionnelle avec une famille (recado, tortillas faites à la main)</span></li>
+              <li><time>9 h</time><span>Atelier de cuisine traditionnelle avec une famille du village. Apprenez à préparer un repas traditionnel aux côtés des femmes de la famille qui vous reçoit, autour du feu de bois où cuisent les tortillas. <em>Option végétarienne disponible.</em></span></li>
               <li><time>10 h</time><span>Découverte des abeilles mélipones et dégustation de miel</span></li>
-              <li><time>11 h</time><span>Baignade au cénote Xcanahaltun ou Chaachab</span></li>
+              <li><time>11 h</time><span>Baignade dans un cénote et explications sur sa formation</span></li>
               <li><time>12 h 30</time><span>Repas préparé pendant l'atelier</span></li>
-              <li><time>14 h</time><span>Atelier d'artisanat avec les artisanes du village (attrape-rêves ou bracelet)</span></li>
+              <li><time>14 h</time><span>Atelier d'artisanat avec une artisane (attrape-rêves)</span></li>
               <li><time>16 h</time><span>Fin de l'excursion</span></li>
             </ol>
               </div>
@@ -136,14 +136,14 @@
         </div>
         <div class="carte" data-carte data-apparition>
           <div class="carte__scene" aria-hidden="true">
-            <img src="assets/img/yalcoba_cenote_xcanahaltun_04-800.webp" srcset="assets/img/yalcoba_cenote_xcanahaltun_04-800.webp 800w, assets/img/yalcoba_cenote_xcanahaltun_04-1600.webp 1600w" sizes="45vw" loading="lazy" alt="Baigneurs dans le cénote Xcanahaltun, sous les stalactites" width="800" height="1067">
+            <img src="assets/img/yalcoba_cenote_xcanahaltun_04-800.webp" srcset="assets/img/yalcoba_cenote_xcanahaltun_04-800.webp 800w, assets/img/yalcoba_cenote_xcanahaltun_04-1600.webp 1600w" sizes="45vw" loading="lazy" alt="Baigneurs dans un cénote, sous les stalactites" width="800" height="1067">
             <img src="assets/img/yalcoba_melipona_03-800.webp" srcset="assets/img/yalcoba_melipona_03-800.webp 800w, assets/img/yalcoba_melipona_03-1600.webp 1600w" sizes="45vw" loading="lazy" alt="L'intérieur d'une ruche d'abeilles mélipones et ses pots de miel" width="800" height="1067">
             <img src="assets/img/yalcoba_melipona_workshop_03-800.webp" srcset="assets/img/yalcoba_melipona_workshop_03-800.webp 800w, assets/img/yalcoba_melipona_workshop_03-1600.webp 1600w" sizes="45vw" loading="lazy" alt="Maritza verse le savon au miel dans les moules pendant l'atelier" width="800" height="1067">
-            <img src="assets/img/yalcoba_handcraft_workshop_01-800.webp" srcset="assets/img/yalcoba_handcraft_workshop_01-800.webp 800w, assets/img/yalcoba_handcraft_workshop_01-1600.webp 1600w" sizes="45vw" loading="lazy" alt="Une artisane du village guide un voyageur pendant l'atelier d'attrape-rêves" width="800" height="533">
-            <img src="assets/img/yalcoba_cooking_workshop_05-800.webp" srcset="assets/img/yalcoba_cooking_workshop_05-800.webp 800w, assets/img/yalcoba_cooking_workshop_05-1600.webp 1600w" sizes="45vw" loading="lazy" alt="Voyageurs et famille autour de la table pendant l'atelier de cuisine" width="800" height="533">
-            <img src="assets/img/yalcoba_vegetarian_lunch_01-800.webp" srcset="assets/img/yalcoba_vegetarian_lunch_01-800.webp 800w, assets/img/yalcoba_vegetarian_lunch_01-1600.webp 1600w" sizes="45vw" loading="lazy" alt="Assiette de tortillas garnies de tomates et oignons, repas végétarien" width="800" height="1067">
+            <img src="assets/img/yalcoba_attrape_reves_01-800.webp" srcset="assets/img/yalcoba_attrape_reves_01-800.webp 800w, assets/img/yalcoba_attrape_reves_01-1600.webp 1600w" sizes="45vw" loading="lazy" alt="Deux voyageurs montrent les attrape-rêves qu'ils ont fabriqués, aux côtés de l'artisane et d'une petite fille, dans une maison au toit de palme" width="800" height="1067">
+            <img src="assets/img/yalcoba_atelier_cuisine_01-800.webp" srcset="assets/img/yalcoba_atelier_cuisine_01-800.webp 800w, assets/img/yalcoba_atelier_cuisine_01-1600.webp 1600w" sizes="45vw" loading="lazy" alt="Des voyageurs, enfants compris, façonnent des tortillas avec deux femmes de la famille, dans une cuisine ouverte du village" width="800" height="1067">
+            <img src="assets/img/yalcoba_pate_tortilla_01-800.webp" srcset="assets/img/yalcoba_pate_tortilla_01-800.webp 800w, assets/img/yalcoba_pate_tortilla_01-1600.webp 1600w" sizes="45vw" loading="lazy" alt="Des mains de voyageurs façonnent des boules de pâte de maïs pour les tortillas" width="800" height="535">
             <img src="assets/img/yalcoba_milpa_04-800.webp" srcset="assets/img/yalcoba_milpa_04-800.webp 800w, assets/img/yalcoba_milpa_04-1600.webp 1600w" sizes="45vw" loading="lazy" alt="Voyageurs dans une milpa, entre les plants de maïs" width="800" height="1067">
-            <img src="assets/img/yalcoba_hike_01-800.webp" srcset="assets/img/yalcoba_hike_01-800.webp 800w, assets/img/yalcoba_hike_01-1600.webp 1600w" sizes="45vw" loading="lazy" alt="Un guide du village montre la forêt pendant la randonnée" width="800" height="535">
+            <img src="assets/img/yalcoba_hike_03-800.webp" srcset="assets/img/yalcoba_hike_03-800.webp 800w, assets/img/yalcoba_hike_03-1600.webp 1600w" sizes="45vw" loading="lazy" alt="Un guide et deux voyageuses au pied d'un arbre immense, au cœur de la forêt" width="800" height="1197">
           </div>
           <ul class="carte__liste">
           <li class="carte__item">
@@ -153,9 +153,8 @@
             <div class="carte__detail" id="activite-0">
               <div class="carte__detail-interieur">
                 <img class="vignette" src="assets/img/yalcoba_cenote_xcanahaltun_04-800.webp" srcset="assets/img/yalcoba_cenote_xcanahaltun_04-800.webp 800w, assets/img/yalcoba_cenote_xcanahaltun_04-1600.webp 1600w" sizes="100vw" loading="lazy" alt="" width="800" height="1067">
-                <p>Xcanahaltun ou Chaachab, baignade et explications sur la formation des cénotes.</p>
-                <span class="carte__devis">Sur devis</span>
-                <a class="bouton bouton--whatsapp bouton--petit" href="https://wa.me/529851060333"><svg aria-hidden="true"><use href="assets/img/icones.svg#whatsapp"/></svg> Demander un devis</a>
+                <p>Baignade et explications sur la formation des cénotes.</p>
+                <a class="bouton bouton--whatsapp carte__whatsapp" href="https://wa.me/529851060333" aria-label="Demander un devis sur WhatsApp"><svg aria-hidden="true"><use href="assets/img/icones.svg#whatsapp"/></svg></a>
               </div>
             </div>
           </li>
@@ -166,9 +165,8 @@
             <div class="carte__detail" id="activite-1">
               <div class="carte__detail-interieur">
                 <img class="vignette" src="assets/img/yalcoba_melipona_03-800.webp" srcset="assets/img/yalcoba_melipona_03-800.webp 800w, assets/img/yalcoba_melipona_03-1600.webp 1600w" sizes="100vw" loading="lazy" alt="" width="800" height="1067">
-                <p>Rencontre avec Maritza, ouverture d'une ruche si la météo le permet, dégustation de miel.</p>
-                <span class="carte__devis">Sur devis</span>
-                <a class="bouton bouton--whatsapp bouton--petit" href="https://wa.me/529851060333"><svg aria-hidden="true"><use href="assets/img/icones.svg#whatsapp"/></svg> Demander un devis</a>
+                <p>Rencontre avec Maritza et ses abeilles mélipones, une espèce <strong>endémique</strong> de la région, sacrée pour les Mayas. Elles <strong>n'ont pas de dard</strong> et sont donc inoffensives : vous pouvez les approcher sans crainte. Ouverture d'une ruche si la météo le permet, puis dégustation de miel.</p>
+                <a class="bouton bouton--whatsapp carte__whatsapp" href="https://wa.me/529851060333" aria-label="Demander un devis sur WhatsApp"><svg aria-hidden="true"><use href="assets/img/icones.svg#whatsapp"/></svg></a>
               </div>
             </div>
           </li>
@@ -179,9 +177,8 @@
             <div class="carte__detail" id="activite-2">
               <div class="carte__detail-interieur">
                 <img class="vignette" src="assets/img/yalcoba_melipona_workshop_03-800.webp" srcset="assets/img/yalcoba_melipona_workshop_03-800.webp 800w, assets/img/yalcoba_melipona_workshop_03-1600.webp 1600w" sizes="100vw" loading="lazy" alt="" width="800" height="1067">
-                <p>Fabrication de son propre savon, à emporter.</p>
-                <span class="carte__devis">Sur devis</span>
-                <a class="bouton bouton--whatsapp bouton--petit" href="https://wa.me/529851060333"><svg aria-hidden="true"><use href="assets/img/icones.svg#whatsapp"/></svg> Demander un devis</a>
+                <p>Après une rapide présentation des ruches et des abeilles mélipones, vous participez avec Maritza à la préparation de <strong>savons bio au miel de mélipone</strong>. Chacun repart avec son savon.</p>
+                <a class="bouton bouton--whatsapp carte__whatsapp" href="https://wa.me/529851060333" aria-label="Demander un devis sur WhatsApp"><svg aria-hidden="true"><use href="assets/img/icones.svg#whatsapp"/></svg></a>
               </div>
             </div>
           </li>
@@ -191,10 +188,9 @@
             </button>
             <div class="carte__detail" id="activite-3">
               <div class="carte__detail-interieur">
-                <img class="vignette" src="assets/img/yalcoba_handcraft_workshop_01-800.webp" srcset="assets/img/yalcoba_handcraft_workshop_01-800.webp 800w, assets/img/yalcoba_handcraft_workshop_01-1600.webp 1600w" sizes="100vw" loading="lazy" alt="" width="800" height="533">
-                <p>Attrape-rêves ou bracelet avec une famille du village, adapté aux enfants.</p>
-                <span class="carte__devis">Sur devis</span>
-                <a class="bouton bouton--whatsapp bouton--petit" href="https://wa.me/529851060333"><svg aria-hidden="true"><use href="assets/img/icones.svg#whatsapp"/></svg> Demander un devis</a>
+                <img class="vignette" src="assets/img/yalcoba_attrape_reves_01-800.webp" srcset="assets/img/yalcoba_attrape_reves_01-800.webp 800w, assets/img/yalcoba_attrape_reves_01-1600.webp 1600w" sizes="100vw" loading="lazy" alt="" width="800" height="1067">
+                <p>Chez une famille locale, aux côtés d'une artisane, vous fabriquez votre propre <strong>attrape-rêves</strong>. Un atelier ludique, idéal avec des enfants. Chacun repart avec sa création.</p>
+                <a class="bouton bouton--whatsapp carte__whatsapp" href="https://wa.me/529851060333" aria-label="Demander un devis sur WhatsApp"><svg aria-hidden="true"><use href="assets/img/icones.svg#whatsapp"/></svg></a>
               </div>
             </div>
           </li>
@@ -204,10 +200,9 @@
             </button>
             <div class="carte__detail" id="activite-4">
               <div class="carte__detail-interieur">
-                <img class="vignette" src="assets/img/yalcoba_cooking_workshop_05-800.webp" srcset="assets/img/yalcoba_cooking_workshop_05-800.webp 800w, assets/img/yalcoba_cooking_workshop_05-1600.webp 1600w" sizes="100vw" loading="lazy" alt="" width="800" height="533">
-                <p>Recado, tortillas faites à la main, repas partagé avec la famille.</p>
-                <span class="carte__devis">Sur devis</span>
-                <a class="bouton bouton--whatsapp bouton--petit" href="https://wa.me/529851060333"><svg aria-hidden="true"><use href="assets/img/icones.svg#whatsapp"/></svg> Demander un devis</a>
+                <img class="vignette" src="assets/img/yalcoba_atelier_cuisine_01-800.webp" srcset="assets/img/yalcoba_atelier_cuisine_01-800.webp 800w, assets/img/yalcoba_atelier_cuisine_01-1600.webp 1600w" sizes="100vw" loading="lazy" alt="" width="800" height="1067">
+                <p>Dans la cuisine d'une famille du village, les femmes de la maison vous apprennent à préparer un <strong>repas traditionnel</strong> : le recado, ce mélange d'épices typique du Yucatán, puis les tortillas façonnées à la main et cuites au feu de bois. Le repas se partage ensuite en famille, autour de la table. <em>Option végétarienne disponible.</em></p>
+                <a class="bouton bouton--whatsapp carte__whatsapp" href="https://wa.me/529851060333" aria-label="Demander un devis sur WhatsApp"><svg aria-hidden="true"><use href="assets/img/icones.svg#whatsapp"/></svg></a>
               </div>
             </div>
           </li>
@@ -217,10 +212,9 @@
             </button>
             <div class="carte__detail" id="activite-5">
               <div class="carte__detail-interieur">
-                <img class="vignette" src="assets/img/yalcoba_vegetarian_lunch_01-800.webp" srcset="assets/img/yalcoba_vegetarian_lunch_01-800.webp 800w, assets/img/yalcoba_vegetarian_lunch_01-1600.webp 1600w" sizes="100vw" loading="lazy" alt="" width="800" height="1067">
-                <p>Repas fait maison et tortilla à fabriquer soi-même.</p>
-                <span class="carte__devis">Sur devis</span>
-                <a class="bouton bouton--whatsapp bouton--petit" href="https://wa.me/529851060333"><svg aria-hidden="true"><use href="assets/img/icones.svg#whatsapp"/></svg> Demander un devis</a>
+                <img class="vignette" src="assets/img/yalcoba_pate_tortilla_01-800.webp" srcset="assets/img/yalcoba_pate_tortilla_01-800.webp 800w, assets/img/yalcoba_pate_tortilla_01-1600.webp 1600w" sizes="100vw" loading="lazy" alt="" width="800" height="535">
+                <p>Une famille du village vous ouvre sa porte pour partager un <strong>repas fait maison</strong>, préparé selon les recettes de la région. Avant de passer à table, vous mettez la main à la pâte (littéralement !) en façonnant vous-même votre tortilla. Un moment simple et chaleureux pour échanger sur la vie au village. <em>Option végétarienne disponible.</em></p>
+                <a class="bouton bouton--whatsapp carte__whatsapp" href="https://wa.me/529851060333" aria-label="Demander un devis sur WhatsApp"><svg aria-hidden="true"><use href="assets/img/icones.svg#whatsapp"/></svg></a>
               </div>
             </div>
           </li>
@@ -231,9 +225,8 @@
             <div class="carte__detail" id="activite-6">
               <div class="carte__detail-interieur">
                 <img class="vignette" src="assets/img/yalcoba_milpa_04-800.webp" srcset="assets/img/yalcoba_milpa_04-800.webp 800w, assets/img/yalcoba_milpa_04-1600.webp 1600w" sizes="100vw" loading="lazy" alt="" width="800" height="1067">
-                <p>Rencontre avec un agriculteur, atelier de semis.</p>
-                <span class="carte__devis">Sur devis</span>
-                <a class="bouton bouton--whatsapp bouton--petit" href="https://wa.me/529851060333"><svg aria-hidden="true"><use href="assets/img/icones.svg#whatsapp"/></svg> Demander un devis</a>
+                <p>Un agriculteur du village vous fait découvrir la <strong>milpa</strong>, le mode de culture traditionnel hérité des Mayas : les plantes y poussent ensemble, en harmonie, et s'entraident. Vous essayez ensuite de planter vous-même les graines. La visite se poursuit avec une autre façon de cultiver, qui consiste à recréer une forêt, mais <strong>comestible</strong>, avec des arbres fruitiers. L'occasion de découvrir les fruits et légumes qui poussent dans la région.</p>
+                <a class="bouton bouton--whatsapp carte__whatsapp" href="https://wa.me/529851060333" aria-label="Demander un devis sur WhatsApp"><svg aria-hidden="true"><use href="assets/img/icones.svg#whatsapp"/></svg></a>
               </div>
             </div>
           </li>
@@ -243,10 +236,9 @@
             </button>
             <div class="carte__detail" id="activite-7">
               <div class="carte__detail-interieur">
-                <img class="vignette" src="assets/img/yalcoba_hike_01-800.webp" srcset="assets/img/yalcoba_hike_01-800.webp 800w, assets/img/yalcoba_hike_01-1600.webp 1600w" sizes="100vw" loading="lazy" alt="" width="800" height="535">
-                <p>Plantes médicinales, légendes, cénote sec.</p>
-                <span class="carte__devis">Sur devis</span>
-                <a class="bouton bouton--whatsapp bouton--petit" href="https://wa.me/529851060333"><svg aria-hidden="true"><use href="assets/img/icones.svg#whatsapp"/></svg> Demander un devis</a>
+                <img class="vignette" src="assets/img/yalcoba_hike_03-800.webp" srcset="assets/img/yalcoba_hike_03-800.webp 800w, assets/img/yalcoba_hike_03-1600.webp 1600w" sizes="100vw" loading="lazy" alt="" width="800" height="1197">
+                <p>Une marche dans la jungle pour découvrir la <strong>faune et la flore</strong>, les plantes des remèdes traditionnels et les légendes qui les accompagnent, jusqu'à un <strong>cénote sec</strong>. En chemin, ce sont les savoirs transmis et hérités des Mayas qui se dévoilent. Niveau facile, mais la chaleur et l'humidité peuvent rendre la marche plus exigeante selon la saison.</p>
+                <a class="bouton bouton--whatsapp carte__whatsapp" href="https://wa.me/529851060333" aria-label="Demander un devis sur WhatsApp"><svg aria-hidden="true"><use href="assets/img/icones.svg#whatsapp"/></svg></a>
               </div>
             </div>
           </li>
@@ -313,10 +305,6 @@
             <div><p>Avec grand plaisir ! Toutes nos activités leur sont adaptées, et l'atelier d'artisanat fait souvent le bonheur des familles. Les enfants de moins de 2 ans ne paient pas. À partir de 2 ans, le tarif est le même pour tous, enfant ou adulte.</p></div>
           </details>
           <details name="faq">
-            <summary>Quel cénote choisir ?</summary>
-            <div><p>Vous avez le choix entre deux cénotes aux ambiances différentes. <strong>Xcanahaltun</strong> est semi-ouvert, avec une eau turquoise et des vestiaires, des douches, des toilettes et des casiers : parfait pour une première fois. <strong>Chaachab</strong> est un peu plus sauvage : la lumière y entre par plusieurs ouvertures, avec de très beaux rayons de soleil entre 11 h et 14 h. Dans les deux, le gilet de sauvetage est facultatif.</p></div>
-          </details>
-          <details name="faq">
             <summary>Quel niveau physique faut-il ?</summary>
             <div><p>Nos deux circuits sont de niveau facile et accessibles à presque tous. Si vous ajoutez la randonnée dans la jungle ou la visite de la milpa à un circuit sur mesure, comptez un peu plus d'efforts : le terrain est irrégulier et la chaleur peut se faire sentir.</p></div>
           </details>
@@ -367,6 +355,6 @@
   <a class="whatsapp-flottant" href="https://wa.me/529851060333" aria-label="Écrire sur WhatsApp">
     <svg aria-hidden="true"><use href="assets/img/icones.svg#whatsapp"/></svg>
   </a>
-  <script src="assets/js/main.js?v=4" defer></script>
+  <script src="assets/js/main.js?v=6" defer></script>
 </body>
 </html>

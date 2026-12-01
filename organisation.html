@@ -17,7 +17,7 @@
   <link rel="preload" href="assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/fraunces-italic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/style.css?v=11">
+  <link rel="stylesheet" href="assets/css/style.css?v=16">
   <script>document.documentElement.classList.add("js")</script>
   <meta property="og:title" content="Toh Tours Yucatán">
   <meta property="og:description" content="Le Yucatán maya, vécu de l'intérieur. Excursions, voyages sur mesure, réceptif.">
@@ -44,7 +44,7 @@
           <li><a href="receptif.html">Réceptif</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
-        <div class="langues" role="group" aria-label="Langue"><a href="organisation.html" hreflang="fr" lang="fr" title="Français" aria-current="true">FR</a><a href="en/organisation.html" hreflang="en" lang="en" title="English">EN</a><a href="es/organisation.html" hreflang="es" lang="es" title="Español">ES</a></div>
+        <div class="langues"><button class="langues__bouton" type="button" aria-expanded="false" aria-controls="langues-liste" aria-label="Langue : Français"><img src="assets/img/drapeaux/fr.svg" alt="" width="20" height="20"><span>FR</span><svg class="langues__chevron" aria-hidden="true"><use href="assets/img/icones.svg#chevron"/></svg></button><ul class="langues__liste" id="langues-liste" aria-label="Langue"><li><a href="organisation.html" hreflang="fr" lang="fr" aria-current="true"><img src="assets/img/drapeaux/fr.svg" alt="" width="20" height="20"><span>Français</span></a></li><li><a href="en/organisation.html" hreflang="en" lang="en"><img src="assets/img/drapeaux/gb.svg" alt="" width="20" height="20"><span>English</span></a></li><li><a href="es/organisation.html" hreflang="es" lang="es"><img src="assets/img/drapeaux/mx.svg" alt="" width="20" height="20"><span>Español</span></a></li></ul></div>
       </nav>
       <a class="bouton bouton--whatsapp bouton--petit" href="https://wa.me/529851060333">
         <svg aria-hidden="true"><use href="assets/img/icones.svg#whatsapp"/></svg> WhatsApp
@@ -129,15 +129,15 @@
             <li><button class="envies__bouton" type="button" aria-pressed="false" data-index="1"><span class="envies__nom">Plages et détente</span></button></li>
             <li><button class="envies__bouton" type="button" aria-pressed="false" data-index="2"><span class="envies__nom">Archéologie</span></button></li>
             <li><button class="envies__bouton" type="button" aria-pressed="false" data-index="3"><span class="envies__nom">Sport et activités d'eau</span><span class="envies__detail">Kayak, snorkeling, plongée.</span></button></li>
-            <li><button class="envies__bouton" type="button" aria-pressed="false" data-index="4"><span class="envies__nom">Nature et faune</span><span class="envies__detail">Balade en bateau dans les mangroves, flamants roses, singes araignées, crocodiles.</span></button></li>
+            <li><button class="envies__bouton" type="button" aria-pressed="false" data-index="4"><span class="envies__nom">Faune et flore</span><span class="envies__detail">Balade en bateau dans les mangroves, flamants roses, singes araignées, crocodiles.</span></button></li>
           </ul>
         </div>
         <div class="envies__scene" aria-hidden="true" data-apparition>
-            <img src="assets/img/rencontre_famille_01-800.webp" srcset="assets/img/rencontre_famille_01-800.webp 800w, assets/img/rencontre_famille_01-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 55vw" loading="lazy" alt="Deux voyageuses avec une famille de Yalcobá devant une maison maya au toit de palme" width="800" height="535">
-            <img src="assets/img/plage_caraibes_01-800.webp" srcset="assets/img/plage_caraibes_01-800.webp 800w, assets/img/plage_caraibes_01-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 55vw" loading="lazy" alt="Plage de la mer des Caraïbes vue entre les palmiers" width="800" height="533">
-            <img src="assets/img/chichen_itza_01-800.webp" srcset="assets/img/chichen_itza_01-800.webp 800w, assets/img/chichen_itza_01-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 55vw" loading="lazy" alt="La pyramide de Kukulcán à Chichén Itzá" width="800" height="533">
-            <img src="assets/img/cenote_turquoise_01-800.webp" srcset="assets/img/cenote_turquoise_01-800.webp 800w, assets/img/cenote_turquoise_01-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 55vw" loading="lazy" alt="Deux enfants assis sur un ponton au bord d'un cénote turquoise" width="800" height="1067">
-            <img src="assets/img/flamants_roses_01-800.webp" srcset="assets/img/flamants_roses_01-800.webp 800w, assets/img/flamants_roses_01-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 55vw" loading="lazy" alt="Flamants roses dans la lagune, devant la mangrove" width="800" height="535">
+            <img src="assets/img/rencontre_jungle_01-800.webp" srcset="assets/img/rencontre_jungle_01-800.webp 800w, assets/img/rencontre_jungle_01-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 55vw" loading="lazy" alt="Deux voyageuses avec une jeune femme de Yalcobá dans la forêt" width="722" height="1080" style="object-position: 50% 30%">
+            <img src="assets/img/plage_palmiers_01-800.webp" srcset="assets/img/plage_palmiers_01-800.webp 800w, assets/img/plage_palmiers_01-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 55vw" loading="lazy" alt="Plage de sable blanc et mer turquoise vue entre les cocotiers" width="800" height="1067" style="object-position: 50% 60%">
+            <img src="assets/img/chichen_itza_02-800.webp" srcset="assets/img/chichen_itza_02-800.webp 800w, assets/img/chichen_itza_02-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 55vw" loading="lazy" alt="La pyramide de Kukulcán à Chichén Itzá sous un ciel bleu" width="800" height="1199" style="object-position: 50% 70%">
+            <img src="assets/img/kayak_lagune_01-800.webp" srcset="assets/img/kayak_lagune_01-800.webp 800w, assets/img/kayak_lagune_01-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 55vw" loading="lazy" alt="Voyageur en kayak sur une lagune turquoise" width="800" height="1067" style="object-position: 50% 50%">
+            <img src="assets/img/flamants_roses_02-800.webp" srcset="assets/img/flamants_roses_02-800.webp 800w, assets/img/flamants_roses_02-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 55vw" loading="lazy" alt="Flamants roses dans la lagune, devant la mangrove" width="800" height="1200" style="object-position: 50% 80%">
         </div>
       </div>
     </section>
@@ -256,6 +256,6 @@
   <a class="whatsapp-flottant" href="https://wa.me/529851060333" aria-label="Écrire sur WhatsApp">
     <svg aria-hidden="true"><use href="assets/img/icones.svg#whatsapp"/></svg>
   </a>
-  <script src="assets/js/main.js?v=4" defer></script>
+  <script src="assets/js/main.js?v=6" defer></script>
 </body>
 </html>

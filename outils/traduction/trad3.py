@@ -1,4 +1,8 @@
 T = {
+"Deux voyageuses avec une jeune femme de Yalcobá dans la forêt": ("Two travellers with a young woman from Yalcobá in the forest", "Dos viajeras con una joven de Yalcobá en el monte"),
+"Plage de sable blanc et mer turquoise vue entre les cocotiers": ("White sand beach and turquoise sea seen between coconut palms", "Playa de arena blanca y mar turquesa vista entre las palmeras de coco"),
+"La pyramide de Kukulcán à Chichén Itzá sous un ciel bleu": ("The Kukulcán pyramid at Chichén Itzá under a blue sky", "La pirámide de Kukulcán en Chichén Itzá bajo un cielo azul"),
+"Voyageur en kayak sur une lagune turquoise": ("A traveller kayaking on a turquoise lagoon", "Viajero en kayak en una laguna turquesa"),
 "Organisation de voyage : Toh Tours Yucatán": ("Tailor-made trips: Toh Tours Yucatán", "Viaje personalizado: Toh Tours Yucatán"),
 "Organisation de <span class=\"accent\">voyage</span>": ("Tailor-made <span class=\"accent\">trips</span>", "Viaje <span class=\"accent\">personalizado</span>"),
 "Votre voyage au Yucatán, <strong>conçu sur mesure</strong> et accompagné de A à Z.": ("Your trip to the Yucatán, <strong>tailor-made</strong> and supported from start to finish.", "Tu viaje a Yucatán, <strong>diseñado contigo</strong> y acompañado de principio a fin."),
@@ -28,7 +32,7 @@ T = {
 "[[0]]Plages et détente</span>": ("[[0]]Beaches and relaxation</span>", "[[0]]Playas y descanso</span>"),
 "[[0]]Archéologie</span>": ("[[0]]Archaeology</span>", "[[0]]Arqueología</span>"),
 "[[0]]Sport et activités d'eau</span>[[1]]Kayak, snorkeling, plongée.</span>": ("[[0]]Sport and water activities</span>[[1]]Kayaking, snorkelling, diving.</span>", "[[0]]Deporte y actividades acuáticas</span>[[1]]Kayak, esnórquel, buceo.</span>"),
-"[[0]]Nature et faune</span>[[1]]Balade en bateau dans les mangroves, flamants roses, singes araignées, crocodiles.</span>": ("[[0]]Nature and wildlife</span>[[1]]Boat trips through the mangroves, flamingos, spider monkeys, crocodiles.</span>", "[[0]]Naturaleza y fauna</span>[[1]]Paseo en lancha por los manglares, flamencos, monos araña, cocodrilos.</span>"),
+"[[0]]Faune et flore</span>[[1]]Balade en bateau dans les mangroves, flamants roses, singes araignées, crocodiles.</span>": ("[[0]]Wildlife and nature</span>[[1]]Boat trips through the mangroves, flamingos, spider monkeys, crocodiles.</span>", "[[0]]Fauna y flora</span>[[1]]Paseo en lancha por los manglares, flamencos, monos araña, cocodrilos.</span>"),
 "Exemple d'itinéraire en <span class=\"accent\">15 jours</span>": ("A sample <span class=\"accent\">15-day</span> itinerary", "Ejemplo de itinerario de <span class=\"accent\">15 días</span>"),
 "[[0]]Passez la souris sur une étape</span>[[1]]Touchez une étape</span> pour découvrir le lieu.": ("[[0]]Hover over a stop</span>[[1]]Tap a stop</span> to see the place.", "[[0]]Pasa el ratón sobre una etapa</span>[[1]]Toca una etapa</span> para descubrir el lugar."),
 "Carte de la péninsule du Yucatán avec les 12 étapes de l'itinéraire": ("Map of the Yucatán Peninsula with the 12 stops of the itinerary", "Mapa de la península de Yucatán con las 12 etapas del itinerario"),

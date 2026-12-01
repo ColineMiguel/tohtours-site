@@ -16,7 +16,7 @@ Votre voyage au Yucatán, conçu sur mesure et accompagné de A à Z.
 - Plages et détente
 - Archéologie
 - Sport et activités d'eau (kayak, snorkeling, plongée)
-- Nature et faune (balade en bateau dans les mangroves, flamants roses, singes araignées, crocodiles)
+- Faune et flore (balade en bateau dans les mangroves, flamants roses, singes araignées, crocodiles)
 
 Photos hors Yalcobá : fournies par Coline dans images/voyages/.
 

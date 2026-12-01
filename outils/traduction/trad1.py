@@ -1,5 +1,7 @@
 A='<span class="accent">'
 T = {
+"Voyageurs façonnant des tortillas avec une famille de Yalcobá, dans sa cuisine": ("Travellers shaping tortillas with a Yalcobá family in their kitchen", "Viajeros haciendo tortillas con una familia de Yalcobá en su cocina"),
+"Pendant l'excursion, une guide en huipil brodé montre les arbres à des voyageurs, sur un sentier près d'une palapa": ("During the tour, a guide in an embroidered huipil points out the trees to travellers, on a path near a palapa", "Durante la excursión, una guía con huipil bordado les muestra los árboles a unos viajeros, en un sendero junto a una palapa"),
 "Toh Tours Yucatán : le Yucatán maya, vécu de l'intérieur": ("Toh Tours Yucatán: the Mayan Yucatán, experienced from the inside", "Toh Tours Yucatán: el Yucatán maya, vivido desde dentro"),
 "Aller au contenu": ("Skip to content", "Ir al contenido"),
 "[[0]]Organisation de voyage[[1]]": ("[[0]]Tailor-made trips[[1]]", "[[0]]Viaje personalizado[[1]]"),
@@ -56,7 +58,7 @@ T = {
 "Toh Tours Yucatán, accueil": ("Toh Tours Yucatán, home", "Toh Tours Yucatán, inicio"),
 "Menu principal": ("Main menu", "Menú principal"),
 "[[0]] Menu": ("[[0]] Menu", "[[0]] Menú"),
-"Le cénote Xcanahaltun, son eau turquoise et ses stalactites, vu depuis l'escalier d'accès": ("The Xcanahaltun cenote, with its turquoise water and stalactites, seen from the entrance stairs", "El cenote Xcanahaltun, con su agua turquesa y sus estalactitas, visto desde la escalera de acceso"),
+"Un cénote, son eau turquoise et ses stalactites, vu depuis l'escalier d'accès": ("A cenote, with its turquoise water and stalactites, seen from the entrance stairs", "Un cenote, con su agua turquesa y sus estalactitas, visto desde la escalera de acceso"),
 "Nos offres": ("What we offer", "Nuestra oferta"),
 "Des voyageurs se baignent dans un cénote, sous les stalactites et une ouverture sur le ciel": ("Travellers swimming in a cenote, under stalactites and an opening to the sky", "Viajeros nadando en un cenote, bajo las estalactitas y una apertura al cielo"),
 "Ponton et palapas sur la lagune turquoise de Bacalar": ("Jetty and palapas on the turquoise lagoon of Bacalar", "Muelle y palapas en la laguna turquesa de Bacalar"),

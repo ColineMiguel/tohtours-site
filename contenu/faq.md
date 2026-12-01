@@ -22,9 +22,6 @@ L'atelier savon met la main à la pâte : vous fabriquez votre propre savon au m
 ## Les enfants sont-ils les bienvenus ?
 Avec grand plaisir ! Toutes nos activités leur sont adaptées, et l'atelier d'artisanat fait souvent le bonheur des familles. Les enfants de moins de 2 ans ne paient pas. À partir de 2 ans, le tarif est le même pour tous, enfant ou adulte.
 
-## Quel cénote choisir ?
-Vous avez le choix entre deux cénotes aux ambiances différentes. **Xcanahaltun** est semi-ouvert, avec une eau turquoise et des vestiaires, des douches, des toilettes et des casiers : parfait pour une première fois. **Chaachab** est un peu plus sauvage : la lumière y entre par plusieurs ouvertures, avec de très beaux rayons de soleil entre 11 h et 14 h. Dans les deux, le gilet de sauvetage est facultatif.
-
 ## Quel niveau physique faut-il ?
 Nos deux circuits sont de niveau facile et accessibles à presque tous. Si vous ajoutez la randonnée dans la jungle ou la visite de la milpa à un circuit sur mesure, comptez un peu plus d'efforts : le terrain est irrégulier et la chaleur peut se faire sentir.
 

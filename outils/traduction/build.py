@@ -29,21 +29,29 @@ def url(lang,page):
   p='' if lang=='fr' else lang+'/'
   return 'https://tohtours.com/'+p+URLS[page]
 def switcher(lang,page):
-  noms={'fr':('FR','Français'),'en':('EN','English'),'es':('ES','Español')}
-  out=[]
+  """Menu déroulant de langue : bouton (drapeau + code) et liste (drapeau + nom)."""
+  noms={'fr':('FR','Français','fr'),'en':('EN','English','gb'),'es':('ES','Español','mx')}
+  pre='' if lang=='fr' else '../'
+  items=[]
   for l in ('fr','en','es'):
     if l==lang: href=page
     elif lang=='fr': href=l+'/'+page
     elif l=='fr': href='../'+page
     else: href='../'+l+'/'+page
     cur=' aria-current="true"' if l==lang else ''
-    out.append('<a href="%s" hreflang="%s" lang="%s" title="%s"%s>%s</a>'%(href,l,l,noms[l][1],cur,noms[l][0]))
+    items.append('<li><a href="%s" hreflang="%s" lang="%s"%s><img src="%sassets/img/drapeaux/%s.svg" alt="" width="20" height="20"><span>%s</span></a></li>'%(href,l,l,cur,pre,noms[l][2],noms[l][1]))
   lab={'fr':'Langue','en':'Language','es':'Idioma'}[lang]
-  return '<div class="langues" role="group" aria-label="%s">%s</div>'%(lab,''.join(out))
+  return ('<div class="langues">'
+    '<button class="langues__bouton" type="button" aria-expanded="false" aria-controls="langues-liste" aria-label="%s%s">'
+    '<img src="%sassets/img/drapeaux/%s.svg" alt="" width="20" height="20"><span>%s</span>'
+    '<svg class="langues__chevron" aria-hidden="true"><use href="%sassets/img/icones.svg#chevron"/></svg></button>'
+    '<ul class="langues__liste" id="langues-liste" aria-label="%s">%s</ul></div>')%(lab,(' : ' if lang=='fr' else ': ')+noms[lang][1],pre,noms[lang][2],noms[lang][0],pre,lab,''.join(items))
 def hreflang(page):
   s=''.join('\n  <link rel="alternate" hreflang="%s" href="%s">'%(l,url(l,page)) for l in ('fr','en','es'))
   return s+'\n  <link rel="alternate" hreflang="x-default" href="%s">'%url('fr',page)
 def common(html,lang,page):
+  html=re.sub(r'\n\s*<link rel="alternate" hreflang[^>]*>','',html)
+  html=re.sub(r'\n\s*<div class="langues".*?</div>','',html,flags=re.S)
   html=re.sub(r'(<link rel="manifest"[^>]*>)',lambda m:m.group(1)+hreflang(page),html,count=1)
   html=re.sub(r'(\s*</nav>)',lambda m:'\n        '+switcher(lang,page)+m.group(1),html,count=1)
   return html
@@ -88,6 +96,6 @@ for lang in ('en','es'):
 # French pages: add hreflang + switcher (text-level, keep formatting)
 for p in PAGES:
   f=os.path.join(SITE,p); h=open(f).read()
-  if 'class="langues"' not in h:
-    open(f,'w').write(common(h,'fr',p))
+  n=common(h,'fr',p)
+  if n!=h: open(f,'w').write(n)
 for k,v in sorted(missing.items()): print(sorted(v),repr(k[:110]))
