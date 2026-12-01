@@ -917,3 +917,4 @@ html:not(.js) .trajets__trajet { stroke-dashoffset: 0; }
 @media (max-width: 600px) { .trajets__etiquette { font-size: 0.82rem; padding: 6px 12px; transform: translate(-50%, calc(-100% - 16px)); } }
 .section__entete .carte__accroche { font-family: var(--titre); font-style: italic; font-size: clamp(1.3rem, 1.1rem + 0.8vw, 1.7rem); color: var(--mot-script); margin-top: 0.8em; }
 .section__entete .carte__accroche + p { margin-top: 0.4em; }
+@media (max-width: 860px) { .recit__photo--toh img { aspect-ratio: 800 / 888; object-position: 50% 50%; } }
