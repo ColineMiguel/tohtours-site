@@ -49,10 +49,23 @@ def switcher(lang,page):
 def hreflang(page):
   s=''.join('\n  <link rel="alternate" hreflang="%s" href="%s">'%(l,url(l,page)) for l in ('fr','en','es'))
   return s+'\n  <link rel="alternate" hreflang="x-default" href="%s">'%url('fr',page)
+# Langue automatique : à la première visite, ouvre la version FR/EN/ES qui correspond
+# à la langue de l'appareil (anglais pour les autres langues). Un choix fait dans le
+# sélecteur est retenu (localStorage, voir main.js) et passe avant. Rien pour les robots
+# d'indexation : chaque version reste indexée sous sa propre adresse (hreflang).
+AUTO_LANGUE=('\n  <script>(function(){try{var c=document.documentElement.lang.slice(0,2),s=null;'
+  'try{s=localStorage.getItem("tt-langue")}catch(e){}'
+  'if(!s){if(/bot|crawl|spider|slurp|lighthouse|headless|preview/i.test(navigator.userAgent))return;'
+  'var l=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""];'
+  'for(var i=0;i<l.length&&!s;i++){var x=String(l[i]).slice(0,2).toLowerCase();if(x=="fr"||x=="en"||x=="es")s=x}'
+  's=s||"en"}'
+  'if(s!=c){var a=document.querySelector(\'link[rel="alternate"][hreflang="\'+s+\'"]\');'
+  'if(a)location.replace(new URL(a.href).pathname+location.search+location.hash)}}catch(e){}})()</script>')
 def common(html,lang,page):
   html=re.sub(r'\n\s*<link rel="alternate" hreflang[^>]*>','',html)
+  html=re.sub(r'\n\s*<script>\(function\(\)\{try\{var c=document.documentElement.lang.*?</script>','',html)
   html=re.sub(r'\n\s*<div class="langues".*?</div>','',html,flags=re.S)
-  html=re.sub(r'(<link rel="manifest"[^>]*>)',lambda m:m.group(1)+hreflang(page),html,count=1)
+  html=re.sub(r'(<link[^>]*rel="manifest"[^>]*/?>)',lambda m:m.group(1)+hreflang(page)+AUTO_LANGUE,html,count=1)
   html=re.sub(r'(\s*</nav>)',lambda m:'\n        '+switcher(lang,page)+m.group(1),html,count=1)
   return html
 def build(page,lang):

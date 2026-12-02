@@ -24,6 +24,12 @@
 
   // Sélecteur de langue : menu déroulant (ordinateur)
   document.querySelectorAll(".langues").forEach(function (menu) {
+    // Le choix manuel est retenu : la langue de l'appareil ne s'applique plus ensuite
+    menu.querySelectorAll("a[hreflang]").forEach(function (lien) {
+      lien.addEventListener("click", function () {
+        try { localStorage.setItem("tt-langue", lien.getAttribute("hreflang")); } catch (e) {}
+      });
+    });
     var bouton = menu.querySelector(".langues__bouton");
     if (!bouton) return;
     var basculer = function (ouvrir) {
