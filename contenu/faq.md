@@ -10,7 +10,7 @@ Oui, toujours. Vous vivez l'expérience avec vos proches, sans groupe mélangé.
 En français, en anglais ou en espagnol. Votre guide traduit chaque échange avec les familles qui vous accueillent, pour que la rencontre soit aussi simple que chaleureuse.
 
 ## Que comprend le prix ?
-Il comprend l'accompagnement par votre guide, la coordination de l'expérience, les activités chez les familles, l'entrée au cénote, le repas et tout le matériel des ateliers. Seuls le transport et les pourboires ne sont pas inclus.
+Il comprend l'accompagnement par votre guide, la coordination de l'expérience, les activités chez les familles, l'entrée au cénote, le repas, tout le matériel des ateliers et la TVA (16 %). Seuls le transport et les pourboires ne sont pas inclus.
 
 ## Quelle différence entre la visite des ruches et l'atelier savon ?
 Les deux se vivent avec Maritza, qui s'occupe des abeilles mélipones de la communauté. Ces abeilles n'ont pas de dard, vous pouvez donc les approcher sans crainte.

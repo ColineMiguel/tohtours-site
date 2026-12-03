@@ -4,7 +4,7 @@ Tous nos circuits sont privés, accompagnés en français (anglais et espagnol p
 
 ## Demi-journée Essentiel
 
-**Environ 4 h · 90 € (1 800 MXN) par personne, IVA incluse · niveau facile**
+**Environ 4 h · 90 € (1 800 MXN) par personne · niveau facile**
 
 Une immersion courte mais complète au cœur de Yalcobá, entre nature, culture et gastronomie. Réalisable le matin comme l'après-midi, idéale à combiner avec Ek Balam ou Chichén Itzá.
 
@@ -15,7 +15,7 @@ Une immersion courte mais complète au cœur de Yalcobá, entre nature, culture 
 
 ## Journée complète Immersion
 
-**Environ 7 h · 130 € (2 600 MXN) par personne, IVA incluse · niveau facile**
+**Environ 7 h · 130 € (2 600 MXN) par personne · niveau facile**
 
 Une journée pour vivre au rythme du village, entre cuisine, nature et savoir-faire traditionnels, au contact de plusieurs familles de la communauté.
 
