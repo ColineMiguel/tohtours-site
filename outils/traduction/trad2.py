@@ -70,7 +70,7 @@ T = {
 "[[0]] Réserver la journée": ("[[0]] Book the full day", "[[0]] Reservar el día completo"),
 "Horaires indicatifs, l'ordre peut être adapté à la météo et à vos envies.": ("Times are approximate; the order can change with the weather and your wishes.", "Horarios orientativos, el orden puede adaptarse al clima y a tus preferencias."),
 "Activités à la <span class=\"accent\">carte</span>": ("À la carte <span class=\"accent\">activities</span>", "Actividades a la <span class=\"accent\">carta</span>"),
-"Toutes privées et accompagnées par votre guide, de 2 à 10 personnes, à partir de 2 activités. 35 € (700 MXN) par personne et par activité, 50 € (1 000 MXN) pour l'atelier de cuisine, IVA incluse.": ('All private and with your guide, for 2 to 10 people, with at least 2 activities. €35 (700 MXN) per person per activity, €50 (1,000 MXN) for the cooking workshop, VAT included.', 'Todas privadas y con tu guía, de 2 a 10 personas, a partir de 2 actividades. 700 MXN (35 €) por persona y por actividad, 1 000 MXN (50 €) el taller de cocina, IVA incluido.'),
+"Toutes privées, de 2 à 10 personnes. Tarif sur demande.": ("All private, for 2 to 10 people. Price on request.", "Todas privadas, de 2 a 10 personas. Precio a consultar."),
 "[[1]][[2]]Cénote</span>[[3]]environ 1 h</span></span>[[4]][[0]]</span>": ("[[1]][[2]]Cenote</span>[[3]]about 1 hour</span></span>[[4]][[0]]</span>", "[[1]][[2]]Cenote</span>[[3]]1 h aprox.</span></span>[[4]][[0]]</span>"),
 "Baignade et explications sur la formation des cénotes.": ("A swim and an explanation of how cenotes form.", "Nado y explicaciones sobre la formación de los cenotes."),
 "Sur devis": ("On request", "Bajo cotización"),
