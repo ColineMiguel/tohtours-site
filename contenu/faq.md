@@ -4,13 +4,13 @@
 Yalcobá est un village maya à 30 minutes de Valladolid, 1 h 30 de Tulum et 2 h 20 de Cancún et de Mérida. C'est une belle étape à associer à Ek Balam (30 minutes) ou à Chichén Itzá (1 h 10). Le transport n'est pas inclus, le plus simple est de venir en voiture. Le lieu de rendez-vous exact vous est envoyé dès que votre réservation est confirmée.
 
 ## Les excursions sont-elles privées ?
-Oui, toujours. Vous vivez l'expérience avec vos proches, sans groupe mélangé. Nous partons à partir de 2 personnes, et jusqu'à 15 (10 pour les ateliers de cuisine et d'artisanat).
+Oui, toujours. Vous vivez l'expérience avec vos proches, sans groupe mélangé. Nous partons de 2 à 10 personnes au maximum, pour que la rencontre avec les familles reste vraie.
 
 ## Dans quelles langues se déroulent les visites ?
 En français, en anglais ou en espagnol. Votre guide traduit chaque échange avec les familles qui vous accueillent, pour que la rencontre soit aussi simple que chaleureuse.
 
 ## Que comprend le prix ?
-Il comprend l'accompagnement par votre guide, la coordination de l'expérience, les activités chez les familles, l'entrée au cénote, le repas et tout le matériel des ateliers. Seuls le transport et les pourboires ne sont pas inclus.
+Il comprend l'accompagnement par votre guide, la coordination de l'expérience, les activités chez les familles, l'entrée au cénote, le repas, tout le matériel des ateliers et la TVA (16 %). Seuls le transport et les pourboires ne sont pas inclus.
 
 ## Quelle différence entre la visite des ruches et l'atelier savon ?
 Les deux se vivent avec Maritza, qui s'occupe des abeilles mélipones de la communauté. Ces abeilles n'ont pas de dard, vous pouvez donc les approcher sans crainte.

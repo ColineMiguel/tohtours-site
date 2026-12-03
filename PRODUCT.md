@@ -41,7 +41,7 @@ Une Française installée au Yucatán depuis 2022, qui a travaillé avec une ONG
 
 - Langue : français uniquement pour la v1. Anglais et espagnol plus tard.
 - Onglets : Excursions, Organisation de voyage, Réceptif, Contact. Organisation et Réceptif s'affichent « Bientôt » tant que leurs textes ne sont pas validés.
-- Prix publics : seulement les deux circuits (75 € / 1 500 MXN et 110 € / 2 200 MXN par personne). Activités à la carte, voyages et réceptif : « Sur devis ».
+- Prix publics (grille du 02/12/2026, prix fixes par personne, IVA 16 % incluse, groupes de 2 à 10 personnes, gratuit pour les moins de 2 ans) : circuits Essentiel 90 € / 1 800 MXN et Immersion 130 € / 2 600 MXN . Activités à la carte : « Sur demande ». Voyages (dès 2 000 €/pers., base 2 semaines), transport depuis Valladolid et réceptif : « Sur devis ».
 - Dépôt public : jamais de prix nets, commissions, noms de clients, noms de famille, noms d'agences partenaires, informations personnelles. Pas d'assurance, statut légal, licence ou agrément. Pas de chiffres d'expérience, nombre de voyageurs ni note Google.
 - Lien vers Legado Salsa Motion seulement en commentaire HTML tant que le site de l'école n'existe pas.
 

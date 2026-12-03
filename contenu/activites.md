@@ -2,7 +2,7 @@
 
 Envie d'un programme qui vous ressemble ? Composez votre propre circuit en combinant les activités qui vous font envie : nous l'organisons avec vous, au rythme qui vous convient.
 
-Toutes privées, à partir de 2 personnes. Tarif : sur devis (demande par WhatsApp).
+Toutes privées, de 2 à 10 personnes. Tarif sur demande.
 
 - **Cénote** (environ 1 h) : Baignade et explications sur la formation des cénotes.
 - **Visite des abeilles mélipones** (environ 1 h 30) : Rencontre avec Maritza et ses abeilles mélipones, une espèce endémique de la région, sacrée pour les Mayas. Elles n'ont pas de dard et sont donc inoffensives : vous pouvez les approcher sans crainte. Ouverture d'une ruche si la météo le permet, puis dégustation de miel.
