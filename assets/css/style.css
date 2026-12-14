@@ -454,7 +454,9 @@ p { margin: 0 0 1em; max-width: 68ch; }
 .contact__liste a:hover { color: var(--accent); }
 .contact__liste svg { width: 22px; height: 22px; flex: none; color: var(--accent); }
 .contact__bas { margin-top: clamp(48px, 8vw, 96px); display: flex; flex-wrap: wrap; gap: 12px 32px; justify-content: space-between; align-items: center; font-size: 0.85rem; color: rgb(242 237 227 / 0.78); }
-.contact__bas img { width: 190px; }
+.contact__bas > img { width: 190px; }
+.contact__badge { display: inline-flex; line-height: 0; }
+.contact__badge img { height: 60px; width: auto; max-width: none; border: 0; }
 @media (max-width: 760px) { .contact__grille { grid-template-columns: 1fr; } .contact { padding-bottom: 96px; } }
 
 /* ---------- Page « Bientôt » ---------- */
