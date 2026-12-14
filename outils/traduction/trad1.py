@@ -70,4 +70,5 @@ T = {
 "Un toh posé sur une branche, avec sa queue turquoise en forme de raquette": ("A toh perched on a branch, with its racket-shaped turquoise tail", "Un toh posado en una rama, con su cola turquesa en forma de raqueta"),
 "5 étoiles sur 5": ("5 out of 5 stars", "5 de 5 estrellas"),
 "Écrire sur WhatsApp": ("Message us on WhatsApp", "Escríbenos por WhatsApp"),
+"Tourist Friendly : jusqu'à 10 % de réduction avec la Tourist Card": ("Tourist Friendly – up to 10% off with Tourist Card", "Tourist Friendly: hasta 10 % de descuento con la Tourist Card"),
 }

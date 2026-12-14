@@ -101,6 +101,7 @@ def build(page,lang):
   html=re.sub(r'(srcset="[^"]*")',lambda m:re.sub(r'(,\s*)(assets/)',r'\1../\2',m.group(1)),html)
   html=re.sub(r"url\((['\"]?)(assets/)",r"url(\1../\2",html)
   html=html.replace('subject=Demande%20r%C3%A9ceptif','subject='+('Ground%20services%20request' if lang=='en' else 'Solicitud%20receptivo'))
+  html=html.replace('badge.tourist.com/badge/106618.svg?variant=featured&amp;theme=light&amp;msg=discount&amp;lang=fr','badge.tourist.com/badge/106618.svg?variant=featured&amp;theme=light&amp;msg=discount&amp;lang='+lang)
   html=common(html,lang,page)
   os.makedirs(os.path.join(SITE,lang),exist_ok=True)
   open(os.path.join(SITE,lang,page),'w').write(html)
